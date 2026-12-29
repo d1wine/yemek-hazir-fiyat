@@ -85,6 +85,7 @@
       "ciğer"
     ],
     "must": [
+      "dana",
       "ciger"
     ],
     "not": [
@@ -103,10 +104,13 @@
       "pismis",
       "arnavut",
       "ciğercisi",
-      "cigercisi"
+      "cigercisi",
+      "lezita",
+      "senpilic",
+      "gedik"
     ],
     "loose": true,
-    "note": "Dana ciğeri kg. Aramada çoğu zaman çıkmıyor; yoksa tahmin. 29.12: pişmiş Arnavut ciğeri seçiliyordu, hariç."
+    "note": "Dana ciğeri kg. Aramada çoğu zaman çıkmıyor; yoksa tahmin. 29.12: pişmiş Arnavut ciğeri seçiliyordu, hariç. 29.12: \"Ciğer 1 Kg\" adlı tavuk ciğeri (Lezita, Şenpiliç) seçiliyordu; adında \"dana\" yazmayan alınmaz."
   },
   {
     "id": "somon-fileto",

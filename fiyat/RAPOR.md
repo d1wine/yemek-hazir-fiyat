@@ -1,19 +1,17 @@
 # Fiyat raporu
 
-Çekim: 2026-12-29T12:35:23.547Z · Kaynak: Market Fiyatı (TÜBİTAK BİLGEM) · marketfiyati.org.tr · Şehirler: İstanbul Anadolu, İstanbul Avrupa, Ankara, İzmir, Bursa, Antalya, Adana, Gaziantep, Samsun
+Çekim: 2026-12-29T18:59:13.779Z · Kaynak: Market Fiyatı (TÜBİTAK BİLGEM) · marketfiyati.org.tr · Şehirler: İstanbul Anadolu, İstanbul Avrupa, Ankara, İzmir, Bursa, Antalya, Adana, Gaziantep, Samsun
 
 Kapsam: malzeme-zincir çiftlerinin %78 kadarında güncel fiyat var.
 Durduran sorun yok.
 
 ## Uyarılar
 
-- tereyagi: a101: önceki çekime göre +42%
-- siyah-zeytin: carrefoursa: şehirler arası fark 4.159 kat; carrefoursa: önceki çekime göre -44%
+- siyah-zeytin: carrefoursa: şehirler arası fark 4.159 kat
 - uzum-pekmezi: carrefoursa: şehirler arası fark 2.331 kat
 - bal: zincirler arası fark 2.6 kat; carrefoursa: şehirler arası fark 3.963 kat
 - kirmizi-mercimek: tarim-kredi: şehirler arası fark 2.456 kat
 - kuru-nohut: carrefoursa: şehirler arası fark 2.416 kat
-- pilavlik-bulgur: carrefoursa: önceki çekime göre +46%
 - tam-bugday-makarna: carrefoursa: şehirler arası fark 2.379 kat
 - eriste: zincirler arası fark 2.6 kat; sok: şehirler arası fark 2.328 kat
 - tarhana: carrefoursa: şehirler arası fark 3.676 kat
@@ -25,8 +23,6 @@ Durduran sorun yok.
 - lavas: zincirler arası fark 3.2 kat
 - sarimsak: carrefoursa: şehirler arası fark 2.445 kat
 - taze-fasulye: yalnız 2 zincirde
-- mantar: carrefoursa: önceki çekime göre -38%
-- domates-salcasi: tarim-kredi: önceki çekime göre -33%
 - tuz: carrefoursa: şehirler arası fark 6.26 kat
 - karabiber: carrefoursa: şehirler arası fark 2.399 kat
 - pul-biber: carrefoursa: şehirler arası fark 2.225 kat
@@ -48,7 +44,7 @@ Durduran sorun yok.
 - cipura-fileto: migros: şehirler arası fark 3.81 kat
 - hindi-gogsu: yalnız 1 zincirde
 - dana-biftek: yalnız 2 zincirde
-- dana-cigeri: yalnız 2 zincirde; carrefoursa: şehirler arası fark 19.791 kat; carrefoursa: önceki çekime göre -97%
+- dana-cigeri: yalnız 1 zincirde; carrefoursa: önceki çekime göre +1879%
 - levrek-fileto: yalnız 2 zincirde
 - karides: zincirler arası fark 3.3 kat
 - tofu: yalnız 2 zincirde
@@ -189,7 +185,7 @@ Durduran sorun yok.
 | Hindi göğsü | – | – | – | 613,27 TL/kg | – | – | – |
 | Hindi füme | 383,33 TL/kg | 541,67 TL/kg | 625,00 TL/kg | 655,56 TL/kg | 640,00 TL/kg | 548,33 TL/kg | 625,00 TL/kg |
 | Dana biftek | – | – | – | – | – | 1450,00 TL/kg | 1299,00 TL/kg |
-| Dana ciğeri | – | – | 89,90 TL/kg | – | 58,95 TL/kg | – | – |
+| Dana ciğeri | – | – | – | – | 1166,67 TL/kg (ind.) | – | – |
 | Somon fileto | – | 672,50 TL/kg | – | 1039,80 TL/kg | – | 824,75 TL/kg | – |
 | Levrek fileto | – | 875,00 TL/kg | – | 1299,83 TL/kg | – | – | – |
 | Ayıklanmış karides | – | – | 458,00 TL/kg | 989,90 TL/kg | 299,00 TL/kg | 598,00 TL/kg | – |
@@ -344,7 +340,7 @@ Durduran sorun yok.
 - **Hindi göğsü**: migros Bolca Bütün Fileto Hindi Göğüs 750 Gr 459,95 TL
 - **Hindi füme**: bim Polonez Hindi Füme 2x90 Gr 69,00 TL · hakmar Danet Hindi Füme Dilimli 60 Gr 37,50 TL · carrefoursa Carrefour Hindi Füme 50 Gr 32,00 TL · migros Migros Hindi Füme 90 Gr 59,00 TL · sok Namet Hindi Füme 7/24 60 Gr 37,50 TL · tarim-kredi Namet Hindi Füme 7/24 60 Gr 32,90 TL · a101 Pınar Aç Bitir Büyük Dilim Hindi Füme 60 Gr 32,50 TL
 - **Dana biftek**: hakmar Haket Dana Biftek 1 Kg 1299,00 TL · tarim-kredi Dana Antrikot 1 Kg 1450,00 TL
-- **Dana ciğeri**: carrefoursa Lezita Tabaklı Ciğer 1 Kg 58,95 TL · sok Şenpiliç Ciğer 1 Kg 89,90 TL
+- **Dana ciğeri**: carrefoursa Petchef Füme Dana Ciğer Cips 150 Gr 175,00 TL
 - **Somon fileto**: migros Omega61 Dondurulmuş Karadeniz Somon Fileto 500 Gr 519,90 TL · a101 Balık Dünyası Dondurulmuş Somon Fileto 400 Gr 269,00 TL · tarim-kredi Balık Ye Somon Fileto 400 Gr 329,90 TL
 - **Levrek fileto**: a101 Balık Dünyası Dondurulmuş Levrek Fileto %10 Glaze 200 Gr 175,00 TL · migros Kallimanis Levrek Fileto 300 Gr 389,95 TL
 - **Ayıklanmış karides**: carrefoursa Karides Et 100-200 Glazeli 1 Kg 299,00 TL · migros Marisfera %30 Glaze Dondurulmuş Et Karides 41/50 1 Kg 989,90 TL · sok Fish Fish Dondurulmuş Soyulmuş Et Karides %50 Glaze 500 Gr 229,00 TL · tarim-kredi Fish Fish Dondurulmuş Soyulmuş Et Karides %50 Glaze 500 Gr 299,00 TL
