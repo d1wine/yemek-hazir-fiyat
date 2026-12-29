@@ -1,0 +1,1152 @@
+[
+  {
+    "id": "hindi-gogsu",
+    "q": [
+      "hindi göğüs",
+      "hindi göğsü"
+    ],
+    "must": [
+      "hindi"
+    ],
+    "any": [
+      "gogus",
+      "gogsu",
+      "bonfile"
+    ],
+    "not": [
+      "fume",
+      "jambon",
+      "salam",
+      "sucuk",
+      "cop sis",
+      "sis",
+      "marine",
+      "kavurma",
+      "dilimli"
+    ],
+    "loose": true,
+    "note": "Çiğ hindi göğüs eti (kg). Füme, dilimli şarküteri ve şiş hariç. Bulunamazsa diğer zincirlerden tahmin edilir."
+  },
+  {
+    "id": "hindi-fume",
+    "q": [
+      "hindi füme"
+    ],
+    "must": [
+      "hindi"
+    ],
+    "any": [
+      "fume"
+    ],
+    "not": [
+      "gogus fume",
+      "kg"
+    ],
+    "size": [
+      50,
+      250
+    ],
+    "note": "Paketli dilimli hindi füme, 50–250 g. Kiloluk şarküteri reyonu hariç."
+  },
+  {
+    "id": "dana-biftek",
+    "q": [
+      "dana biftek",
+      "dana bonfile",
+      "antrikot"
+    ],
+    "must": [
+      "dana|antrikot"
+    ],
+    "any": [
+      "biftek",
+      "bonfile",
+      "antrikot"
+    ],
+    "not": [
+      "kofte",
+      "marine",
+      "kavurma",
+      "pastirma",
+      "fume",
+      "hamburger",
+      "burger"
+    ],
+    "loose": true,
+    "note": "Biftek/bonfile/antrikot, kg fiyatı. Çok az markette var."
+  },
+  {
+    "id": "dana-cigeri",
+    "q": [
+      "dana ciğer",
+      "ciğer"
+    ],
+    "must": [
+      "ciger"
+    ],
+    "not": [
+      "kuzu",
+      "tavuk",
+      "pate",
+      "sarma",
+      "kedi",
+      "kopek",
+      "mama",
+      "pilic",
+      "tavuk",
+      "yurek",
+      "banvit",
+      "erpilic",
+      "beypilic"
+    ],
+    "loose": true,
+    "note": "Dana ciğeri kg. Aramada çoğu zaman çıkmıyor; yoksa tahmin."
+  },
+  {
+    "id": "somon-fileto",
+    "q": [
+      "somon fileto"
+    ],
+    "must": [
+      "somon"
+    ],
+    "any": [
+      "fileto"
+    ],
+    "not": [
+      "fume",
+      "marine",
+      "lakerda",
+      "salata"
+    ],
+    "size": [
+      200,
+      1000
+    ],
+    "note": "Somon fileto; taze kiloluk ve dondurulmuş paket ikisi de sayılır (ikisi de tarifte aynı iş görür). Karadeniz alabalığı da 'somon' adıyla satılır, kabul edildi."
+  },
+  {
+    "id": "levrek-fileto",
+    "q": [
+      "levrek fileto",
+      "levrek"
+    ],
+    "must": [
+      "levrek"
+    ],
+    "not": [
+      "marine",
+      "fume"
+    ],
+    "loose": true,
+    "yield": 1,
+    "any": [
+      "fileto"
+    ],
+    "note": "Levrek fileto. Bütün levrek ayrıca kurala alınmadı; yalnız fileto yazanlar."
+  },
+  {
+    "id": "karides",
+    "q": [
+      "karides"
+    ],
+    "must": [
+      "karides"
+    ],
+    "any": [
+      "karides et",
+      "ayiklanmis",
+      "et karides",
+      "jumbo",
+      "temizlenmis"
+    ],
+    "not": [
+      "kalamar",
+      "bohca",
+      "kadayifli",
+      "pane",
+      "kokteyl",
+      "cips",
+      "sos",
+      "kraker"
+    ],
+    "size": [
+      200,
+      1000
+    ],
+    "note": "Ayıklanmış (et) dondurulmuş karides, 200 g–1 kg. Kaplamalı, bohça, kalamar karışımı hariç."
+  },
+  {
+    "id": "tofu",
+    "q": [
+      "tofu"
+    ],
+    "must": [
+      "tofu"
+    ],
+    "not": [
+      "kebap",
+      "zeytinli",
+      "tutsu",
+      "aromali",
+      "baharatli",
+      "topu"
+    ],
+    "size": [
+      150,
+      500
+    ],
+    "note": "Sade tofu, 150–500 g."
+  },
+  {
+    "id": "hellim",
+    "q": [
+      "hellim"
+    ],
+    "must": [
+      "hellim"
+    ],
+    "not": [
+      "light",
+      "nane",
+      "izgara sos"
+    ],
+    "size": [
+      180,
+      500
+    ],
+    "note": "Hellim peyniri, 180–500 g paket."
+  },
+  {
+    "id": "dil-peyniri",
+    "q": [
+      "dil peyniri"
+    ],
+    "must": [
+      "dil peynir"
+    ],
+    "not": [
+      "organik",
+      "fume"
+    ],
+    "size": [
+      150,
+      500
+    ],
+    "note": "Paketli dil peyniri, 150–500 g; kiloluk reyon ve füme hariç."
+  },
+  {
+    "id": "kefir",
+    "q": [
+      "kefir"
+    ],
+    "must": [
+      "kefir"
+    ],
+    "not": [
+      "meyve",
+      "cilek",
+      "mango",
+      "portakal",
+      "laktozsuz",
+      "aromali",
+      "light",
+      "protein",
+      "vanilya",
+      "muz",
+      "cocuk"
+    ],
+    "size": [
+      900,
+      2000
+    ],
+    "note": "Sade kefir, 1–2 L."
+  },
+  {
+    "id": "yumurta-beyazi",
+    "q": [
+      "yumurta akı",
+      "sıvı yumurta beyazı",
+      "pastörize yumurta"
+    ],
+    "must": [
+      "yumurta"
+    ],
+    "any": [
+      "aki",
+      "sivi",
+      "pastorize"
+    ],
+    "not": [
+      "adet"
+    ],
+    "mlAsG": true,
+    "gAsMl": true,
+    "size": [
+      200,
+      1200
+    ],
+    "note": "Pastörize sıvı yumurta akı. Çoğu markette yok; yoksa tahmin."
+  },
+  {
+    "id": "krema",
+    "q": [
+      "krema"
+    ],
+    "must": [
+      "krema"
+    ],
+    "not": [
+      "eksi",
+      "smetana",
+      "az yagli",
+      "light",
+      "bitkisel",
+      "sprey",
+      "kahve",
+      "pasta kremasi",
+      "krem santi",
+      "santi",
+      "cikolata",
+      "laktozsuz",
+      "organik",
+      "pepsi",
+      "treats",
+      "cola",
+      "gazoz"
+    ],
+    "size": [
+      180,
+      1000
+    ],
+    "note": "Sıvı sütlü krema (%18 civarı), 200 ml–1 L. Ekşi krema, bitkisel krema ve krem şanti hariç."
+  },
+  {
+    "id": "protein-tozu",
+    "q": [
+      "protein tozu",
+      "whey protein"
+    ],
+    "must": [
+      "protein"
+    ],
+    "any": [
+      "toz",
+      "whey"
+    ],
+    "not": [
+      "bar",
+      "cips",
+      "kurabiye",
+      "cikolata",
+      "cilek",
+      "muz",
+      "karamel"
+    ],
+    "size": [
+      300,
+      1200
+    ],
+    "note": "Sade/aromasız protein tozu. Market zincirlerinde çoğu aromalı; sade yoksa tahmin."
+  },
+  {
+    "id": "kinoa",
+    "q": [
+      "kinoa"
+    ],
+    "must": [
+      "kinoa"
+    ],
+    "not": [
+      "cips",
+      "patlag",
+      "topping",
+      "karisik",
+      "chia",
+      "salata",
+      "kraker",
+      "makarna",
+      "penne",
+      "mercimek",
+      "sebzeli"
+    ],
+    "size": [
+      200,
+      1000
+    ],
+    "note": "Beyaz kinoa, 200 g–1 kg."
+  },
+  {
+    "id": "kadayif",
+    "q": [
+      "tel kadayıf",
+      "çiğ kadayıf",
+      "tepsi kadayıf"
+    ],
+    "must": [
+      "kadayif"
+    ],
+    "not": [
+      "fistikli",
+      "burma",
+      "soguk",
+      "topu",
+      "kizartilmis",
+      "peynirli",
+      "mini",
+      "kunefe",
+      "karides"
+    ],
+    "size": [
+      200,
+      1000
+    ],
+    "note": "Çiğ tel kadayıf (tepsi kadayıf). Hazır tatlı, kızartılmış ve künefe hariç."
+  },
+  {
+    "id": "gullac-yapragi",
+    "q": [
+      "güllaç"
+    ],
+    "must": [
+      "gullac"
+    ],
+    "not": [
+      "tatli",
+      "hazir"
+    ],
+    "size": [
+      100,
+      600
+    ],
+    "note": "Güllaç yaprağı; Ramazan dışında çoğu markette yok, yoksa tahmin."
+  },
+  {
+    "id": "asurelik-bugday",
+    "q": [
+      "aşurelik buğday"
+    ],
+    "must": [
+      "asurelik"
+    ],
+    "not": [
+      "organik"
+    ],
+    "size": [
+      800,
+      2500
+    ],
+    "note": "Aşurelik buğday, 1 kg civarı."
+  },
+  {
+    "id": "cilek",
+    "q": [
+      "çilek"
+    ],
+    "sub": [
+      "Mevsim Meyveleri",
+      "Orman Meyveleri"
+    ],
+    "must": [
+      "cilek"
+    ],
+    "not": [
+      "recel",
+      "dondurulmus",
+      "kurusu",
+      "aromali",
+      "sut",
+      "yogurt"
+    ],
+    "loose": true,
+    "note": "Taze çilek; kışın çoğu zaman yok, yoksa tahmin."
+  },
+  {
+    "id": "ayva",
+    "q": [
+      "ayva"
+    ],
+    "sub": [
+      "Ayva"
+    ],
+    "must": [
+      "ayva"
+    ],
+    "not": [
+      "recel",
+      "lokum",
+      "gurme",
+      "kurusu"
+    ],
+    "loose": true,
+    "gPerPiece": 300,
+    "note": "Taze ayva kg ile satılır; 1 adet ≈ 300 g."
+  },
+  {
+    "id": "avokado",
+    "q": [
+      "avokado"
+    ],
+    "sub": [
+      "Avokado"
+    ],
+    "must": [
+      "avokado"
+    ],
+    "not": [
+      "yag",
+      "kup",
+      "dondurulmus",
+      "sabun",
+      "sampuan",
+      "yemeye hazir",
+      "paket"
+    ],
+    "size": [
+      1,
+      1
+    ],
+    "note": "Tek avokado (adet fiyatı). Yemeye hazır paket ve donuk küp hariç."
+  },
+  {
+    "id": "findik",
+    "q": [
+      "fındık içi",
+      "fındık"
+    ],
+    "must": [
+      "findik"
+    ],
+    "not": [
+      "ezme",
+      "krem",
+      "kakaolu",
+      "cikolata",
+      "kabuklu",
+      "kavrulmus",
+      "tuzlu",
+      "aromali",
+      "toz",
+      "pralin",
+      "sutlu",
+      "gofret",
+      "bar",
+      "dondurma",
+      "yag",
+      "ruyasi"
+    ],
+    "size": [
+      100,
+      500
+    ],
+    "note": "Çiğ ya da natürel iç fındık, 100–500 g. Kavrulmuş/tuzlu ve ezme hariç.",
+    "any": [
+      "ic",
+      "ici",
+      "cig",
+      "naturel"
+    ]
+  },
+  {
+    "id": "kabak-cekirdegi",
+    "q": [
+      "kabak çekirdeği içi",
+      "kabak çekirdeği"
+    ],
+    "must": [
+      "kabak cekirdeg"
+    ],
+    "any": [
+      "ici",
+      "cig"
+    ],
+    "not": [
+      "ezme",
+      "yag",
+      "protein",
+      "tuzlu",
+      "kavrulmus"
+    ],
+    "size": [
+      100,
+      500
+    ],
+    "note": "İç (kabuksuz) kabak çekirdeği; kabuklu kavrulmuş çerezlik hariç."
+  },
+  {
+    "id": "susam",
+    "q": [
+      "susam"
+    ],
+    "must": [
+      "susam"
+    ],
+    "not": [
+      "yag",
+      "ezme",
+      "tahin",
+      "kraker",
+      "bar",
+      "pasta",
+      "simit"
+    ],
+    "size": [
+      50,
+      500
+    ],
+    "note": "Susam, 50–500 g baharat paketi."
+  },
+  {
+    "id": "hindistan-cevizi",
+    "q": [
+      "hindistan cevizi"
+    ],
+    "must": [
+      "hindistan cevizi"
+    ],
+    "not": [
+      "yag",
+      "sut",
+      "kaplı",
+      "kapli",
+      "cikolata",
+      "aromali",
+      "gofret",
+      "bar",
+      "su ",
+      "suyu",
+      "granola",
+      "biskuvi",
+      "sandvic",
+      "kremali",
+      "cikolata",
+      "protein"
+    ],
+    "size": [
+      50,
+      500
+    ],
+    "note": "Rende (toz) hindistan cevizi, 50–500 g."
+  },
+  {
+    "id": "kuru-kayisi",
+    "q": [
+      "kuru kayısı"
+    ],
+    "must": [
+      "kayisi"
+    ],
+    "not": [
+      "recel",
+      "lokum",
+      "bar",
+      "pestil",
+      "kup kesik",
+      "gun kurusu"
+    ],
+    "size": [
+      120,
+      500
+    ],
+    "note": "Kükürtlü sarı kuru kayısı, 120–500 g. Gün kurusu (koyu, daha pahalı) hariç."
+  },
+  {
+    "id": "petibor-biskuvi",
+    "q": [
+      "petibör"
+    ],
+    "must": [
+      "petibor"
+    ],
+    "not": [
+      "kakaolu",
+      "kakao",
+      "cikolata",
+      "sutlu",
+      "tam bugday",
+      "glutensiz"
+    ],
+    "size": [
+      150,
+      1000
+    ],
+    "note": "Sade petibör bisküvi, 150 g–1 kg."
+  },
+  {
+    "id": "bitter-cikolata",
+    "q": [
+      "bitter çikolata"
+    ],
+    "must": [
+      "bitter"
+    ],
+    "not": [
+      "biskuvi",
+      "fistik",
+      "portakal",
+      "badem",
+      "findik",
+      "karamel",
+      "nane",
+      "drops",
+      "kuvertur",
+      "baton",
+      "gofret",
+      "dolgulu",
+      "seker ilavesiz",
+      "kremali",
+      "hosbes",
+      "wafer"
+    ],
+    "size": [
+      50,
+      200
+    ],
+    "note": "Sade bitter tablet çikolata, 50–200 g."
+  },
+  {
+    "id": "vanilin",
+    "q": [
+      "şekerli vanilin",
+      "vanilin"
+    ],
+    "must": [
+      "vanilin"
+    ],
+    "not": [
+      "aroma",
+      "sivi",
+      "cubuk"
+    ],
+    "size": [
+      20,
+      120
+    ],
+    "note": "Şekerli vanilin, 5 g'lık paketler halinde 50–100 g."
+  },
+  {
+    "id": "soya-sosu",
+    "q": [
+      "soya sosu"
+    ],
+    "must": [
+      "soya sos"
+    ],
+    "not": [
+      "aci",
+      "tatli",
+      "teriyaki",
+      "glutensiz",
+      "tuzu azaltilmis",
+      "az tuzlu",
+      "koyu"
+    ],
+    "size": [
+      100,
+      600
+    ],
+    "note": "Klasik soya sosu, 100–600 ml."
+  },
+  {
+    "id": "hardal",
+    "q": [
+      "hardal"
+    ],
+    "must": [
+      "hardal"
+    ],
+    "not": [
+      "balli",
+      "taneli",
+      "aci",
+      "tohum",
+      "toz",
+      "dijon",
+      "mild",
+      "cips",
+      "misir"
+    ],
+    "size": [
+      150,
+      600
+    ],
+    "note": "Sade hardal, 150–600 g."
+  },
+  {
+    "id": "hazir-kahve",
+    "q": [
+      "hazır kahve",
+      "granül kahve",
+      "gold kahve"
+    ],
+    "must": [
+      "kahve"
+    ],
+    "any": [
+      "gold",
+      "classic",
+      "klasik",
+      "granul",
+      "hazir kahve"
+    ],
+    "not": [
+      "2si1",
+      "3u1",
+      "2'si 1",
+      "3'u 1",
+      "latte",
+      "mocha",
+      "cappuccino",
+      "karamel",
+      "hindiba",
+      "aromali",
+      "kremali",
+      "sutlu",
+      "filtre",
+      "turk kahvesi",
+      "espresso",
+      "cekirdek",
+      "kapsul",
+      "cikolata",
+      "dubai",
+      "adet"
+    ],
+    "size": [
+      40,
+      300
+    ],
+    "note": "Sade granül hazır kahve (gold/klasik), 40–300 g. Karışım (2'si 1 arada, latte) hariç."
+  },
+  {
+    "id": "kedi-dili",
+    "q": [
+      "kedi dili"
+    ],
+    "must": [
+      "kedi dili"
+    ],
+    "not": [
+      "cikolata",
+      "kakaolu",
+      "disk"
+    ],
+    "size": [
+      100,
+      500
+    ],
+    "note": "Kedi dili bisküvi, 100–500 g."
+  },
+  {
+    "id": "antep-fistigi",
+    "q": [
+      "antep fıstığı içi",
+      "iç antep fıstığı",
+      "boz iç fıstık"
+    ],
+    "must": [
+      "fisti"
+    ],
+    "any": [
+      "ic ",
+      "ici",
+      "boz",
+      "toz"
+    ],
+    "not": [
+      "kabuklu",
+      "kavrulmus",
+      "tuzlu",
+      "dondurma",
+      "kahve",
+      "cikolata",
+      "ezme",
+      "krem"
+    ],
+    "size": [
+      50,
+      500
+    ],
+    "note": "İç (kabuksuz) antep fıstığı, tatlı için; kabuklu kavrulmuş çerezlik hariç. Toz fıstık da sayılır."
+  },
+  {
+    "id": "kuru-incir",
+    "q": [
+      "kuru incir"
+    ],
+    "must": [
+      "incir"
+    ],
+    "not": [
+      "recel",
+      "kup",
+      "kesik",
+      "bar",
+      "lokum",
+      "pestil",
+      "granola",
+      "cevizli"
+    ],
+    "size": [
+      150,
+      500
+    ],
+    "note": "Bütün kuru incir, 150–500 g."
+  },
+  {
+    "id": "orman-meyvesi",
+    "q": [
+      "orman meyveleri dondurulmuş",
+      "dondurulmuş orman meyvesi"
+    ],
+    "must": [
+      "orman meyve"
+    ],
+    "any": [
+      "dondurulmus",
+      "donuk"
+    ],
+    "not": [
+      "turta",
+      "dondurma",
+      "pasta",
+      "yogurt"
+    ],
+    "size": [
+      250,
+      1000
+    ],
+    "note": "Dondurulmuş orman meyvesi karışımı, 250 g–1 kg."
+  },
+  {
+    "id": "visne",
+    "q": [
+      "dondurulmuş vişne",
+      "vişne"
+    ],
+    "must": [
+      "visne"
+    ],
+    "any": [
+      "dondurulmus",
+      "donuk"
+    ],
+    "not": [
+      "dondurma",
+      "limon",
+      "cilek",
+      "recel",
+      "suyu",
+      "nektar"
+    ],
+    "size": [
+      250,
+      1000
+    ],
+    "note": "Dondurulmuş vişne, 250 g–1 kg."
+  },
+  {
+    "id": "tatli-patates",
+    "q": [
+      "tatlı patates"
+    ],
+    "must": [
+      "tatli patates"
+    ],
+    "not": [
+      "cips",
+      "bebek",
+      "baby",
+      "pure"
+    ],
+    "loose": true,
+    "note": "Taze tatlı patates, kg."
+  },
+  {
+    "id": "enginar",
+    "q": [
+      "soyulmuş enginar",
+      "enginar"
+    ],
+    "must": [
+      "enginar"
+    ],
+    "any": [
+      "soyulmus",
+      "temizlenmis",
+      "canak"
+    ],
+    "not": [
+      "konserve",
+      "kavanoz",
+      "kalbi",
+      "zeytinyagli",
+      "mercimek",
+      "yag icerisinde",
+      "tukas",
+      "burcu"
+    ],
+    "size": [
+      2,
+      20
+    ],
+    "gPerPiece": 100,
+    "note": "Temizlenmiş (soyulmuş) taze ya da donuk enginar çanağı. Adetle satılan (10 Adet) doğrudan; gramla satılan için 1 çanak ≈ 100 g."
+  },
+  {
+    "id": "milfoy",
+    "q": [
+      "milföy"
+    ],
+    "must": [
+      "milfoy"
+    ],
+    "not": [
+      "tereyagli",
+      "borek",
+      "pogaca",
+      "hazir"
+    ],
+    "size": [
+      400,
+      1500
+    ],
+    "note": "Dondurulmuş milföy hamuru, 500 g–1 kg."
+  },
+  {
+    "id": "mozzarella",
+    "q": [
+      "mozzarella"
+    ],
+    "must": [
+      "mozzarella"
+    ],
+    "not": [
+      "manda",
+      "mini",
+      "suda",
+      "top",
+      "organik",
+      "light",
+      "cubuk"
+    ],
+    "size": [
+      150,
+      700
+    ],
+    "note": "Rende ya da blok pizza mozzarellası, 150–700 g. Suda (taze top) mozzarella hariç: daha pahalı ve farklı kullanım."
+  },
+  {
+    "id": "pastirma",
+    "q": [
+      "pastırma"
+    ],
+    "must": [
+      "pastirma"
+    ],
+    "not": [
+      "sucuk",
+      "kavurma",
+      "kg",
+      "1 kg"
+    ],
+    "size": [
+      60,
+      250
+    ],
+    "note": "Paketli dilimli pastırma, 60–250 g."
+  },
+  {
+    "id": "kuzu-kusbasi",
+    "q": [
+      "kuzu kuşbaşı",
+      "kuzu"
+    ],
+    "must": [
+      "kuzu"
+    ],
+    "any": [
+      "kusbasi",
+      "but",
+      "gerdan"
+    ],
+    "not": [
+      "corbalik",
+      "sakatat",
+      "pirzola",
+      "lokum",
+      "kafa",
+      "ciger",
+      "kiyma",
+      "sis"
+    ],
+    "loose": true,
+    "note": "Kuzu kuşbaşı (kemiksiz) kg. Çok az markette var."
+  },
+  {
+    "id": "palamut",
+    "q": [
+      "palamut"
+    ],
+    "must": [
+      "palamut"
+    ],
+    "not": [
+      "lakerda",
+      "dondurulmus",
+      "dil",
+      "konserve",
+      "fume"
+    ],
+    "loose": true,
+    "gPerPiece": 1000,
+    "note": "Taze palamut. '1 Adet' satılır; bir palamut ≈ 1 kg kabul edildi (mevsimine göre 0,7–1,5 kg)."
+  },
+  {
+    "id": "mercimek-makarnasi",
+    "q": [
+      "mercimek makarnası",
+      "mercimekli makarna"
+    ],
+    "must": [
+      "mercimek"
+    ],
+    "any": [
+      "makarna",
+      "penne",
+      "fusilli"
+    ],
+    "not": [
+      "cips",
+      "corba"
+    ],
+    "size": [
+      200,
+      600
+    ],
+    "note": "Kırmızı mercimek makarnası; çoğu markette yok, yoksa tahmin."
+  },
+  {
+    "id": "kuru-borulce",
+    "q": [
+      "börülce"
+    ],
+    "must": [
+      "borulce"
+    ],
+    "not": [
+      "taze",
+      "konserve",
+      "zeytinyagli",
+      "salata",
+      "deniz",
+      "tursu",
+      "haslanmis",
+      "mas"
+    ],
+    "size": [
+      400,
+      1200
+    ],
+    "note": "Kuru börülce, 400 g–1,2 kg."
+  }
+]

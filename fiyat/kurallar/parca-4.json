@@ -1,0 +1,701 @@
+[
+  {
+    "id": "kimyon",
+    "q": [
+      "kimyon"
+    ],
+    "sub": [
+      "Baharatlar"
+    ],
+    "must": [
+      "kimyon"
+    ],
+    "not": [
+      "organik",
+      "cam",
+      "tane",
+      "tohum",
+      "kopru"
+    ],
+    "size": [
+      40,
+      200
+    ],
+    "note": "Ground cumin in 40–200 g bags; 1 kg catering packs, glass jars (cam, 2–3x price) and whole seeds excluded."
+  },
+  {
+    "id": "kuru-nane",
+    "q": [
+      "kuru nane",
+      "nane"
+    ],
+    "sub": [
+      "Nane"
+    ],
+    "must": [
+      "nane"
+    ],
+    "not": [
+      "organik",
+      "cam",
+      "cay",
+      "sakiz",
+      "limon",
+      "yag",
+      "taze"
+    ],
+    "size": [
+      20,
+      150
+    ],
+    "note": "Dried mint in 20–150 g bags; sub Nane keeps out tea/gum. 1 kg catering pack and glass jars excluded."
+  },
+  {
+    "id": "kekik",
+    "q": [
+      "kekik"
+    ],
+    "sub": [
+      "Kekik"
+    ],
+    "must": [
+      "kekik"
+    ],
+    "not": [
+      "organik",
+      "cam",
+      "bal",
+      "kraker",
+      "suyu",
+      "yag",
+      "cay",
+      "zahter"
+    ],
+    "size": [
+      20,
+      150
+    ],
+    "note": "Dried thyme in 20–150 g bags; sub Kekik keeps out honey/crackers/oil. 1 kg pack and glass jars excluded."
+  },
+  {
+    "id": "sumak",
+    "q": [
+      "sumak"
+    ],
+    "sub": [
+      "Baharatlar"
+    ],
+    "must": [
+      "sumak"
+    ],
+    "not": [
+      "organik",
+      "cam",
+      "eksi",
+      "sos"
+    ],
+    "size": [
+      50,
+      200
+    ],
+    "note": "Ground sumac in 50–200 g bags; nar ekşisi/sauces and glass jars excluded."
+  },
+  {
+    "id": "tarcin",
+    "q": [
+      "tarçın"
+    ],
+    "sub": [
+      "Baharatlar"
+    ],
+    "must": [
+      "tarcin"
+    ],
+    "not": [
+      "organik",
+      "cam",
+      "kabuk",
+      "cubuk",
+      "seylon"
+    ],
+    "size": [
+      30,
+      200
+    ],
+    "note": "Ground cinnamon (toz) only: stick/bark (çubuk, kabuk, seylon) is a different, pricier product. 1 kg pack and glass jars excluded."
+  },
+  {
+    "id": "zerdecal",
+    "q": [
+      "zerdeçal"
+    ],
+    "sub": [
+      "Baharatlar"
+    ],
+    "must": [
+      "zerdecal"
+    ],
+    "not": [
+      "organik",
+      "cam",
+      "karabiber",
+      "zencefil"
+    ],
+    "size": [
+      40,
+      150
+    ],
+    "note": "Ground turmeric in 40–150 g bags; organic, glass jars and 1 kg pack excluded. Discount chains (BİM/A101) often do not list it."
+  },
+  {
+    "id": "kabartma-tozu",
+    "q": [
+      "kabartma tozu"
+    ],
+    "sub": [
+      "Kabartma Tozu"
+    ],
+    "must": [
+      "kabartma"
+    ],
+    "not": [
+      "glutensiz",
+      "organik",
+      "karbonat"
+    ],
+    "size": [
+      50,
+      200
+    ],
+    "gPerPiece": 10,
+    "note": "Baking powder is sold as 10 g sachets (10x10 g = 100 g); karbonat (baking soda) is excluded. gPerPiece 10 reads titles like \"20 Adet\" with no weight."
+  },
+  {
+    "id": "ceviz-ici",
+    "q": [
+      "ceviz içi",
+      "iç ceviz"
+    ],
+    "sub": [
+      "Çiğ Kuruyemiş"
+    ],
+    "must": [
+      "ceviz ic|ic ceviz"
+    ],
+    "not": [
+      "elma",
+      "karisik",
+      "kirik",
+      "ekonomik",
+      "organik",
+      "kaplamali",
+      "bal"
+    ],
+    "size": [
+      100,
+      500
+    ],
+    "note": "Whole walnut kernels (ceviz içi / iç ceviz) 100–500 g. Kırık/ekonomik (broken, lower grade) and in-shell excluded; Migros may pick a 500 g pack when it is on discount."
+  },
+  {
+    "id": "cig-badem",
+    "q": [
+      "çiğ badem",
+      "badem içi"
+    ],
+    "sub": [
+      "Çiğ Kuruyemiş",
+      "Kavrulmuş Kuruyemiş"
+    ],
+    "must": [
+      "badem"
+    ],
+    "any": [
+      "cig",
+      "naturel"
+    ],
+    "not": [
+      "kavrulmus",
+      "tuzlu",
+      "fume",
+      "kaplamali",
+      "soslu",
+      "cikolata",
+      "sutu",
+      "ezmesi",
+      "unu",
+      "organik",
+      "karisik",
+      "kabuklu",
+      "file",
+      "soyulmus",
+      "asurelik",
+      "beyaz"
+    ],
+    "size": [
+      70,
+      500
+    ],
+    "note": "Raw almonds with skin, 70–500 g: title must say çiğ or naturel. Roasted, salted, blanched (soyulmuş/aşurelik/beyaz) excluded; plain \"Badem İçi\" without çiğ is skipped because it may be roasted."
+  },
+  {
+    "id": "fistik-ezmesi",
+    "q": [
+      "fıstık ezmesi"
+    ],
+    "sub": [
+      "Fıstık Ezmesi"
+    ],
+    "must": [
+      "fistik ezmesi|fistigi ezmesi|krem fistik"
+    ],
+    "any": [
+      "sekersiz",
+      "seker ilavesiz",
+      "ilavesiz",
+      "%100",
+      "100%",
+      "sade"
+    ],
+    "not": [
+      "kakao",
+      "cikolata",
+      "karamel",
+      "antep",
+      "findik",
+      "bal",
+      "protein tozu",
+      "organik"
+    ],
+    "size": [
+      250,
+      500
+    ],
+    "note": "Unsweetened only: title must say şekersiz, şeker ilavesiz, %100 or sade. Brands that are 100% peanut but do not say it (e.g. Züber Original) are missed; cocoa, honey and caramel kinds excluded."
+  },
+  {
+    "id": "hurma",
+    "q": [
+      "hurma"
+    ],
+    "sub": [
+      "Kuru Meyveler"
+    ],
+    "must": [
+      "hurma"
+    ],
+    "not": [
+      "medjoul",
+      "mebrum",
+      "taze",
+      "barhi",
+      "ezme",
+      "fistik",
+      "seftali",
+      "elma",
+      "karpuz",
+      "dolgulu",
+      "kaplamali",
+      "cikolata",
+      "kurabiye",
+      "topu",
+      "organik",
+      "badem",
+      "ceviz",
+      "jumbo",
+      "trabzon",
+      "cennet",
+      "dilim"
+    ],
+    "size": [
+      150,
+      1000
+    ],
+    "note": "Plain dried dates 150–1000 g. Medjoul/Mebrum (premium) and fresh Barhi excluded, as is Trabzon/Cennet hurması (persimmon). Varieties differ a lot (Halas ~150 TL/kg vs Sukkari/Deglet 300–650), so chains are not like-for-like."
+  },
+  {
+    "id": "kuru-uzum",
+    "q": [
+      "kuru üzüm"
+    ],
+    "sub": [
+      "Kuru Meyveler"
+    ],
+    "must": [
+      "kuru uzum"
+    ],
+    "not": [
+      "aromali",
+      "leblebi",
+      "kurabiye",
+      "siyah",
+      "cekirdekli",
+      "organik",
+      "karisik",
+      "kus uzumu"
+    ],
+    "size": [
+      140,
+      1000
+    ],
+    "note": "Seedless sultana raisins 140–1000 g; black, seeded (çekirdekli) and flavoured excluded."
+  },
+  {
+    "id": "chia-tohumu",
+    "q": [
+      "chia tohumu"
+    ],
+    "sub": [
+      "Süper Tohumlar"
+    ],
+    "must": [
+      "chia"
+    ],
+    "not": [
+      "organik"
+    ],
+    "size": [
+      80,
+      500
+    ],
+    "note": "Plain chia 80–500 g; organic excluded."
+  },
+  {
+    "id": "kakao",
+    "q": [
+      "kakao"
+    ],
+    "sub": [
+      "Kakao"
+    ],
+    "must": [
+      "kakao"
+    ],
+    "not": [
+      "organik",
+      "parcacik",
+      "nib",
+      "gourmet",
+      "icecek",
+      "sicak",
+      "sutlu",
+      "seker"
+    ],
+    "size": [
+      50,
+      250
+    ],
+    "note": "Plain baking cocoa powder 50–250 g (sub Kakao keeps out ice cream/biscuits). Gourmet, organic, drinking chocolate excluded. 2x25 g sachets cost about twice the 100 g packs per kg."
+  },
+  {
+    "id": "toz-seker",
+    "q": [
+      "toz şeker"
+    ],
+    "sub": [
+      "Toz Şeker"
+    ],
+    "must": [
+      "toz seker"
+    ],
+    "not": [
+      "esmer",
+      "organik",
+      "kup",
+      "pudra",
+      "kahverengi"
+    ],
+    "size": [
+      1000,
+      3000
+    ],
+    "note": "Granulated sugar 1–3 kg. 5 kg sacks excluded as bulk (they are ~10% cheaper per kg); powdered, brown, cube excluded."
+  },
+  {
+    "id": "misir-nisastasi",
+    "q": [
+      "mısır nişastası"
+    ],
+    "sub": [
+      "Nişasta"
+    ],
+    "must": [
+      "misir nisasta"
+    ],
+    "not": [
+      "organik",
+      "glutensiz"
+    ],
+    "size": [
+      150,
+      500
+    ],
+    "note": "Corn starch 150–500 g; organic and \"glutensiz\"-labelled premium packs excluded (corn starch is gluten-free anyway)."
+  },
+  {
+    "id": "irmik",
+    "q": [
+      "irmik"
+    ],
+    "sub": [
+      "İrmik"
+    ],
+    "must": [
+      "irmik"
+    ],
+    "not": [
+      "misir",
+      "helva",
+      "organik",
+      "sutlu",
+      "baby",
+      "glutensiz",
+      "pirinc",
+      "tam bugday"
+    ],
+    "size": [
+      400,
+      1000
+    ],
+    "note": "Wheat semolina 400–1000 g; corn semolina, helva mixes, baby food excluded."
+  },
+  {
+    "id": "kuru-barbunya",
+    "q": [
+      "barbunya"
+    ],
+    "sub": [
+      "Barbunya"
+    ],
+    "must": [
+      "barbunya"
+    ],
+    "not": [
+      "pilaki",
+      "konserve",
+      "haslanmis",
+      "hazir",
+      "taze",
+      "organik"
+    ],
+    "size": [
+      500,
+      2500
+    ],
+    "note": "Dry borlotti beans 500–2500 g (sub Barbunya = dry legume shelf); canned pilaki, haşlanmış and 25 kg sacks excluded."
+  },
+  {
+    "id": "bezelye",
+    "q": [
+      "bezelye",
+      "dondurulmuş bezelye"
+    ],
+    "sub": [
+      "Dondurulmuş Sebzeler"
+    ],
+    "must": [
+      "bezelye"
+    ],
+    "not": [
+      "organik",
+      "garnitur",
+      "karisik",
+      "havuc",
+      "misir",
+      "patates"
+    ],
+    "size": [
+      400,
+      1000
+    ],
+    "low": 0.2,
+    "note": "Frozen peas 400–1000 g (sub Dondurulmuş Sebzeler). low 0.2: the market has two real tiers (discount-chain brands ~90–110 TL/kg vs SuperFresh/Feast ~310 TL/kg), so the default 0.35 dropped BİM wrongly."
+  },
+  {
+    "id": "bamya",
+    "q": [
+      "bamya"
+    ],
+    "sub": [
+      "Dondurulmuş Sebzeler"
+    ],
+    "must": [
+      "bamya"
+    ],
+    "not": [
+      "organik"
+    ],
+    "size": [
+      400,
+      1000
+    ],
+    "low": 0.2,
+    "note": "Frozen okra 400–1000 g. low 0.2 for the same two-tier reason as peas (BİM ~220 TL/kg vs SuperFresh/Feast ~520)."
+  },
+  {
+    "id": "asma-yapragi",
+    "q": [
+      "asma yaprağı",
+      "salamura yaprak"
+    ],
+    "sub": [
+      "Asma Yaprağı"
+    ],
+    "must": [
+      "yaprag|yaprak"
+    ],
+    "not": [
+      "sarma",
+      "dolma",
+      "zeytinyagli",
+      "hazir",
+      "organik"
+    ],
+    "size": [
+      250,
+      1000
+    ],
+    "note": "Brined vine leaves 250–1000 g (sub Asma Yaprağı); ready sarma excluded. Weights are as labelled (gross, incl. brine)."
+  },
+  {
+    "id": "dolmalik-biber",
+    "q": [
+      "dolma biber",
+      "dolmalık biber"
+    ],
+    "sub": [
+      "Biber"
+    ],
+    "must": [
+      "dolma"
+    ],
+    "not": [
+      "kurutulmus",
+      "kuru",
+      "aci",
+      "tursu",
+      "organik",
+      "kirmizi",
+      "sari",
+      "renkli",
+      "konserve",
+      "sarma"
+    ],
+    "loose": true,
+    "note": "Fresh green bell pepper for stuffing, sold per kg (A101: 300 g pack, converted per kg). Red/yellow bell pepper and dried dolmalık excluded."
+  },
+  {
+    "id": "beyaz-lahana",
+    "q": [
+      "lahana"
+    ],
+    "sub": [
+      "Yeşillikler"
+    ],
+    "must": [
+      "lahana"
+    ],
+    "not": [
+      "kirmizi",
+      "mor",
+      "tursu",
+      "brokoli",
+      "bruksel",
+      "kara ?lahana",
+      "yaprak",
+      "dolma",
+      "organik",
+      "salata"
+    ],
+    "loose": true,
+    "note": "Fresh white cabbage per kg; red, kara lahana, brussels and pickles excluded."
+  },
+  {
+    "id": "kirmizi-lahana",
+    "q": [
+      "kırmızı lahana",
+      "mor lahana"
+    ],
+    "sub": [
+      "Yeşillikler"
+    ],
+    "must": [
+      "lahana"
+    ],
+    "any": [
+      "kirmizi",
+      "mor"
+    ],
+    "not": [
+      "tursu",
+      "organik",
+      "salata",
+      "dogranmis"
+    ],
+    "loose": true,
+    "note": "Fresh red cabbage per kg; pickles excluded."
+  },
+  {
+    "id": "semizotu",
+    "q": [
+      "semizotu",
+      "semiz otu"
+    ],
+    "sub": [
+      "Yeşillikler"
+    ],
+    "must": [
+      "semiz ?otu"
+    ],
+    "not": [
+      "organik",
+      "salata"
+    ],
+    "loose": true,
+    "note": "Purslane, summer vegetable. Only per-kg or gram listings are accepted; Tarım Kredi lists \"Semizotu 1 Adet\" with no weight, which is skipped on purpose (bunch weight unknown). Expect no price in winter."
+  },
+  {
+    "id": "balkabagi",
+    "q": [
+      "bal kabağı",
+      "balkabağı"
+    ],
+    "sub": [
+      "Kabak"
+    ],
+    "must": [
+      "bal ?kabag"
+    ],
+    "not": [
+      "cekirdek",
+      "recel",
+      "pure",
+      "corba",
+      "tatli",
+      "organik"
+    ],
+    "loose": true,
+    "note": "Fresh pumpkin per kg (also bought as slices priced per kg). Seeds, jam, puree, soup excluded."
+  },
+  {
+    "id": "cipura-fileto",
+    "q": [
+      "çipura"
+    ],
+    "must": [
+      "cipura"
+    ],
+    "not": [
+      "organik",
+      "marine",
+      "soslu",
+      "pane",
+      "hazir",
+      "dondurulmus",
+      "temizlenmis"
+    ],
+    "loose": true,
+    "note": "Fileto ayrıca satılmıyor; bütün çipura alınıp balıkçıda fileto yapılır. Fileto verimi yaklaşık %42: yield 0.42, yani 1 kg bütün balık ≈ 420 g fileto.",
+    "yield": 0.42
+  }
+]

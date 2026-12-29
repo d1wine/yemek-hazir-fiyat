@@ -1,0 +1,6 @@
+{
+  "name": "yemek-hazir-fiyat",
+  "private": true,
+  "type": "module",
+  "scripts": { "fiyat:cek": "node fiyat/cek.mjs", "fiyat:dene": "node fiyat/dene.mjs" }
+}

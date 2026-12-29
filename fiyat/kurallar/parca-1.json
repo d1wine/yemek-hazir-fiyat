@@ -1,0 +1,836 @@
+[
+  {
+    "id": "yumurta",
+    "q": [
+      "yumurta"
+    ],
+    "sub": [
+      "M Boy Yumurta",
+      "L Boy Yumurta"
+    ],
+    "must": [
+      "yumurta"
+    ],
+    "not": [
+      "organik",
+      "gezen",
+      "kafessiz",
+      "koy",
+      "bildircin",
+      "omega",
+      "cikolata"
+    ],
+    "size": [
+      6,
+      30
+    ],
+    "note": "Standart kafes yumurtası, M ya da L boy, 6–30'lu paket; adet sayısı başlıktan okunur. Organik, gezen tavuk, köy, kafessiz, omega-3 ve bıldırcın hariç. Fiyat en ucuz adet fiyatlı pakettir (genelde 30'lu)."
+  },
+  {
+    "id": "sut",
+    "pages": 5,
+    "q": [
+      "süt"
+    ],
+    "sub": [
+      "UHT Süt",
+      "Pastörize Süt"
+    ],
+    "must": [
+      "sut"
+    ],
+    "not": [
+      "laktozsuz",
+      "organik",
+      "protein",
+      "barista",
+      "kakaolu",
+      "cikolatali",
+      "cilekli",
+      "muzlu",
+      "aromali",
+      "light",
+      "yarim yagli",
+      "az yagli",
+      "yagsiz",
+      "keci",
+      "bebek",
+      "devam",
+      "cocuk",
+      "kids",
+      "\\d\\s*x\\s*\\d",
+      "[^0-9.,][0-2]([.,][0-9]+)?\\s*yagli",
+      "latte",
+      "jersey",
+      "cig sut"
+    ],
+    "size": [
+      500,
+      2000
+    ],
+    "note": "Tam yağlı (%3 ve üstü) inek sütü, UHT ya da pastörize, 0,5–2 L. Yarım yağlı/light ve yağ oranı %0–2,x yazanlar ([^0-9.,][0-2]... kalıbı) hariç; 200 ml ve 6x200 ml paketler, laktozsuz, aromalı, barista, organik hariç. Alt kategori 75 üründen büyük, 5 sayfa."
+  },
+  {
+    "id": "yogurt",
+    "pages": 5,
+    "q": [
+      "yoğurt"
+    ],
+    "sub": [
+      "Kaymaksız Yoğurt"
+    ],
+    "must": [
+      "yogurt"
+    ],
+    "not": [
+      "laktozsuz",
+      "organik",
+      "probiyotik",
+      "light",
+      "yarim yagli",
+      "az yagli",
+      "yagsiz",
+      "%0",
+      "keci",
+      "manda",
+      "koyun",
+      "suzme",
+      "meyveli",
+      "cilekli",
+      "bebek",
+      "cocuk",
+      "protein",
+      "comlek",
+      "sarimsakli",
+      "granola",
+      "\\d\\s*x\\s*\\d"
+    ],
+    "size": [
+      750,
+      2000
+    ],
+    "note": "Sade tam yağlı (kaymaksız) yoğurt, 750 g–2 kg kap. 3 kg kova evlerde de yaygın ve kilosu daha ucuz ama 1 kg tarif için aralık dışı bırakıldı; light/yarım yağlı, çömlek, manda, laktozsuz, probiyotik hariç."
+  },
+  {
+    "id": "suzme-yogurt",
+    "q": [
+      "süzme yoğurt"
+    ],
+    "sub": [
+      "Süzme Yoğurt"
+    ],
+    "must": [
+      "suzme yogurt"
+    ],
+    "not": [
+      "quark",
+      "protein",
+      "organik",
+      "laktozsuz",
+      "light",
+      "az yagli",
+      "yagsiz",
+      "keci",
+      "meyveli",
+      "\\d\\s*x\\s*\\d"
+    ],
+    "size": [
+      350,
+      1000
+    ],
+    "note": "Sade süzme yoğurt, 350 g–1 kg (en ucuz kilo genelde 900 g kova). Quark/proteinli, light, laktozsuz hariç."
+  },
+  {
+    "id": "ayran",
+    "q": [
+      "ayran"
+    ],
+    "sub": [
+      "Ayran"
+    ],
+    "must": [
+      "ayran"
+    ],
+    "not": [
+      "naneli",
+      "acili",
+      "kefir",
+      "asi",
+      "organik",
+      "laktozsuz",
+      "yarim yagli",
+      "kara maya",
+      "karamaya",
+      "eksi maya",
+      "kisnisli",
+      "\\d\\s*x\\s*\\d"
+    ],
+    "size": [
+      900,
+      2500
+    ],
+    "note": "Aile boyu şişe (1–2,5 L). 200–300 ml bardak ve 6'lı paketler hariç; naneli, acılı, kara/ekşi mayalı hariç."
+  },
+  {
+    "id": "beyaz-peynir",
+    "pages": 9,
+    "q": [
+      "beyaz peynir"
+    ],
+    "sub": [
+      "Beyaz Peynir"
+    ],
+    "must": [
+      "beyaz peynir"
+    ],
+    "not": [
+      "otlu",
+      "az yagli",
+      "yarim yagli",
+      "yagsiz",
+      "light",
+      "organik",
+      "keci",
+      "koyun",
+      "manda",
+      "gurme",
+      "gourmet",
+      "ezine",
+      "serpme",
+      "laktozsuz",
+      "teneke",
+      "suzme",
+      "tava",
+      "probiyotik",
+      "protein",
+      "\\d\\s*x\\s*\\d"
+    ],
+    "size": [
+      400,
+      1000
+    ],
+    "note": "Klasik tam yağlı inek beyaz peyniri, 400 g–1 kg. Süzme beyaz peynir (kilosu %15–30 ucuz, farklı yapım) ayrı ürün sayıldı, hariç; tava, light/az yağlı, keçi/koyun, Ezine ve gurme hariç. Alt kategoride 200'ü aşkın ürün olduğu için 9 sayfa taranır."
+  },
+  {
+    "id": "kasar-peyniri",
+    "pages": 6,
+    "q": [
+      "kaşar peyniri"
+    ],
+    "sub": [
+      "Kaşar Peyniri"
+    ],
+    "must": [
+      "kasar"
+    ],
+    "not": [
+      "eski",
+      "organik",
+      "light",
+      "az yagli",
+      "yarim yagli",
+      "rende",
+      "pizza",
+      "keci",
+      "koyun",
+      "laktozsuz",
+      "kars",
+      "biber",
+      "kekik",
+      "protein",
+      "\\d\\s*x\\s*\\d"
+    ],
+    "size": [
+      200,
+      1000
+    ],
+    "note": "Taze (tam yağlı) inek kaşarı, 200 g–1 kg blok ya da dilim. Eski/olgun kaşar, Kars, keçi, laktozsuz, proteinli, baharatlı, rende ve kaşkaval hariç. 125 ürün için 6 sayfa."
+  },
+  {
+    "id": "lor-peyniri",
+    "q": [
+      "lor peyniri"
+    ],
+    "sub": [
+      "Lor"
+    ],
+    "must": [
+      "lor"
+    ],
+    "not": [
+      "surulebilir",
+      "protein",
+      "organik",
+      "keci"
+    ],
+    "size": [
+      250,
+      1000
+    ],
+    "low": 0.5,
+    "note": "Yağsız ve yarım yağlı taze lor ikisi de kabul (tariflerde birbirinin yerine geçer). low 0.5: BİM'de 1 kg yağsız lor 89 TL (kilo 89 TL) görünüyor, aynı zincirin 500 g'lık loru kilo 155 TL; diğerleri kilo 150–200 TL, bu fiyat büyük olasılıkla hatalı ya da geçici, elenir."
+  },
+  {
+    "id": "labne",
+    "q": [
+      "labne"
+    ],
+    "sub": [
+      "Labne"
+    ],
+    "must": [
+      "labne"
+    ],
+    "not": [
+      "laktozsuz",
+      "organik",
+      "light",
+      "protein",
+      "zeytinli",
+      "kekikli",
+      "biberli",
+      "\\d\\s*x\\s*[1-4]?\\d\\s*gr"
+    ],
+    "size": [
+      150,
+      600
+    ],
+    "note": "Sade labne, 150–600 g (3x180 g paket dahil); 8x20 g gibi tek kullanımlık porsiyonlar ve çeşnili labne hariç."
+  },
+  {
+    "id": "tereyagi",
+    "pages": 4,
+    "q": [
+      "tereyağı"
+    ],
+    "sub": [
+      "Kahvaltılık Tereyağı",
+      "Yemeklik Tereyağı"
+    ],
+    "must": [
+      "tereyag"
+    ],
+    "not": [
+      "margarin",
+      "organik",
+      "keci",
+      "koy",
+      "yayik",
+      "topak",
+      "hususi",
+      "light",
+      "laktozsuz",
+      "jersey",
+      "\\d\\s*x\\s*\\d"
+    ],
+    "size": [
+      125,
+      1000
+    ],
+    "note": "Kahvaltılık ve yemeklik tereyağı ikisi de kabul (tarifte pişirmeye girer). En ucuz kilo fiyatı genelde 1 kg yemeklik/market markası tereyağı (kilo ~450–600 TL), marka 250 g'lık paketler kilo 700–1000 TL; 'tereyağ' adı geçmeyen sade yağ/sürülebilir yağ, margarin, köy/yayık/topak, laktozsuz hariç."
+  },
+  {
+    "id": "badem-sutu",
+    "q": [
+      "badem sütü"
+    ],
+    "sub": [
+      "Bitkisel Süt"
+    ],
+    "must": [
+      "badem"
+    ],
+    "not": [
+      "cikolatali",
+      "kakaolu",
+      "vanilyali",
+      "barista",
+      "kahve",
+      "protein",
+      "organik"
+    ],
+    "size": [
+      500,
+      1500
+    ],
+    "note": "Sade badem sütü. Başlıkta 'şekersiz' arayınca yalnız Migros kalıyor; şekerli/şekersiz aynı markada aynı fiyatta olduğu için ikisi de kabul. Şube çoğunda yok: genelde yalnız Migros, CarrefourSA, A101."
+  },
+  {
+    "id": "siyah-zeytin",
+    "pages": 6,
+    "q": [
+      "siyah zeytin"
+    ],
+    "sub": [
+      "Siyah Zeytin"
+    ],
+    "must": [
+      "siyah zeytin"
+    ],
+    "not": [
+      "organik",
+      "marine",
+      "dilim",
+      "ezme",
+      "cekirdeksiz",
+      "biberli",
+      "kekikli",
+      "soslu"
+    ],
+    "size": [
+      300,
+      1000
+    ],
+    "note": "Sofralık siyah zeytin, 300 g–1 kg. En ucuz kilo fiyatı küçük kalibreden (2XS–4XS) gelir; tarif için uygun. 2 kg ve teneke boylar, marine/çekirdeksiz/dilimli hariç."
+  },
+  {
+    "id": "tahin",
+    "q": [
+      "tahin"
+    ],
+    "sub": [
+      "Tahin"
+    ],
+    "must": [
+      "tahin"
+    ],
+    "not": [
+      "organik",
+      "kepekli",
+      "pekmez",
+      "kakao",
+      "cikolata",
+      "krema",
+      "bal",
+      "helva",
+      "gurme",
+      "bozkir",
+      "siyah",
+      "fethiye",
+      "tahin gucu"
+    ],
+    "size": [
+      250,
+      1000
+    ],
+    "note": "Sade (tek ya da çifte kavrulmuş) susam tahini, 250 g–1 kg. Kepekli/bozkır, siyah tahin, organik, tahin kreması ve karışımlar hariç."
+  },
+  {
+    "id": "uzum-pekmezi",
+    "q": [
+      "üzüm pekmezi"
+    ],
+    "sub": [
+      "Üzüm Pekmezi"
+    ],
+    "must": [
+      "uzum pekmez"
+    ],
+    "not": [
+      "organik",
+      "tahin",
+      "kis pekmez",
+      "keciboynuzu",
+      "dut",
+      "harnup"
+    ],
+    "size": [
+      300,
+      1300
+    ],
+    "note": "Sıvı üzüm pekmezi, 300 g–1,3 kg. Kış (katı) pekmezi, tahinli karışım, dut/keçiboynuzu ve organik hariç."
+  },
+  {
+    "id": "bal",
+    "q": [
+      "çiçek balı"
+    ],
+    "sub": [
+      "Çiçek Balı"
+    ],
+    "must": [
+      "cicek bal"
+    ],
+    "not": [
+      "organik",
+      "petek",
+      "tup",
+      "kestane",
+      "anzer",
+      "oyuncak",
+      "\\d\\s*x\\s*\\d"
+    ],
+    "size": [
+      300,
+      1000
+    ],
+    "note": "Süzme çiçek balı, 300 g–1 kg kavanoz. Petek, organik, tüp, oyuncaklı ve 2 kg hariç. 'Yayla' balları da kabul; en ucuzu genelde ova/market markası çıkar."
+  },
+  {
+    "id": "tavuk-gogsu",
+    "q": [
+      "tavuk göğsü",
+      "piliç bonfile"
+    ],
+    "sub": [
+      "Tavuk Göğüs"
+    ],
+    "any": [
+      "bonfile",
+      "fileto"
+    ],
+    "not": [
+      "donuk",
+      "dondurulmus",
+      "soslu",
+      "izgara",
+      "marine",
+      "kekikli",
+      "pesto",
+      "chili",
+      "acili",
+      "dilim",
+      "organik",
+      "gezen",
+      "koy",
+      "kusbasi",
+      "parmak",
+      "tatli",
+      "julyen",
+      "sinitzel",
+      "snitzel",
+      "pane"
+    ],
+    "loose": true,
+    "note": "Kemiksiz taze göğüs (bonfile/fileto), kilo fiyatından 500 g'a çevrilir. Kemikli 'bütün göğüs' / 'sırtsız göğüs' kilosu %30–45 ucuz ama tarifler kemiksiz göğüs ister, hariç. Donuk, soslu/marine, dilimli ızgara, parmak/jülyen hariç."
+  },
+  {
+    "id": "tavuk-but",
+    "q": [
+      "tavuk but",
+      "kemiksiz but",
+      "pirzola"
+    ],
+    "sub": [
+      "Tavuk But",
+      "Tavuk Pirzola"
+    ],
+    "must": [
+      "but|pirzola"
+    ],
+    "any": [
+      "kemiksiz",
+      "pirzola",
+      "but izgara",
+      "izgaralik"
+    ],
+    "not": [
+      "donuk",
+      "dondurulmus",
+      "soslu",
+      "marine",
+      "kekikli",
+      "baget",
+      "kalcali",
+      "incik",
+      "organik",
+      "gezen",
+      "koy",
+      "kusbasi",
+      "sis",
+      "hindi",
+      "kuzu"
+    ],
+    "loose": true,
+    "note": "Kemiksiz taze but: markette 'kemiksiz but', 'but ızgara', 'ızgaralık but' ya da 'pirzola' adıyla satılır; kilo fiyatından 500 g'a çevrilir. Kemikli kalçalı but/baget/incik, donuk ve soslu hariç. Adında 'but' geçmeyen 'ızgara tava' belirsiz olduğu için hariç. Son hali denenmedi: \"Tavuk Pirzola\" alt kategorisi (facet, 15 ürün) API kesilmeden hemen önce eklendi; but ızgara kısmı İstanbul Anadolu'da denendi (4 zincir)."
+  },
+  {
+    "id": "dana-kiyma",
+    "q": [
+      "dana kıyma",
+      "kıyma"
+    ],
+    "sub": [
+      "Dana Kıyma"
+    ],
+    "must": [
+      "kiyma"
+    ],
+    "not": [
+      "donuk",
+      "dondurulmus",
+      "kuzu",
+      "yagsiz",
+      "tavuk",
+      "hindi",
+      "kofte",
+      "organik",
+      "dana kuzu"
+    ],
+    "loose": true,
+    "note": "Taze orta yağlı (%15–20) dana kıyma, paket ya da kasap; kilo fiyatından 250 g'a çevrilir. Yağsız kıyma (kilosu ~%30 pahalı), dana-kuzu karışık ve donuk hariç. Kaynak: kesif.txt."
+  },
+  {
+    "id": "dana-kusbasi",
+    "q": [
+      "dana kuşbaşı",
+      "kuşbaşı"
+    ],
+    "sub": [
+      "Dana Kuşbaşı"
+    ],
+    "must": [
+      "kusbasi"
+    ],
+    "not": [
+      "donuk",
+      "dondurulmus",
+      "kuzu",
+      "tavuk",
+      "pilic",
+      "soslu",
+      "marine",
+      "organik"
+    ],
+    "loose": true,
+    "note": "Taze dana kuşbaşı, paket ya da kasap; kilo fiyatından 250 g'a çevrilir. Sote, gerdan ve donuk hariç. Kaynak: kesif.txt."
+  },
+  {
+    "id": "sucuk",
+    "q": [
+      "dana sucuk",
+      "sucuk"
+    ],
+    "sub": [
+      "Sucuk"
+    ],
+    "must": [
+      "sucuk"
+    ],
+    "not": [
+      "hindi",
+      "tavuk",
+      "pilic",
+      "sucuklu",
+      "kokteyl",
+      "mini",
+      "isil islem",
+      "\\d\\s*x\\s*\\d"
+    ],
+    "size": [
+      150,
+      500
+    ],
+    "note": "Fermente dana sucuk, 150–500 g paket. Isıl işlem görmüş sucuk (Gıda Kodeksi'nde ayrı ürün, daha ucuz) adında yazıyorsa hariç; yazmıyorsa elenemez. Hindi/tavuk ve 75–100 g aç-bitir paketler hariç. Kaynak: kesif.txt."
+  },
+  {
+    "id": "hamsi",
+    "q": [
+      "hamsi"
+    ],
+    "sub": [
+      "Hamsi"
+    ],
+    "must": [
+      "hamsi"
+    ],
+    "not": [
+      "marine",
+      "donuk",
+      "dondurulmus",
+      "zeytinli",
+      "sarma",
+      "soslu"
+    ],
+    "loose": true,
+    "note": "Taze bütün hamsi (tezgâh, kilo fiyatı) → 500 g. DİKKAT: malzeme \"temizlenmiş hamsi\"; bütün hamsiden temizlenince ağırlığın ~%40'ı gider, yani bu fiyat gerçek maliyetin altında kalır (eşleştiricide verim katsayısı yok). Donuk temizlenmiş hamsi, marine, sarma hariç. Mevsimlik: yazın çoğu zincirde yok. Bütün hamsi satılır; temizlenince (baş, iç, kılçık) yaklaşık %60 kalır: yield 0.6.",
+    "yield": 0.6
+  },
+  {
+    "id": "uskumru-fileto",
+    "q": [
+      "uskumru fileto",
+      "uskumru"
+    ],
+    "sub": [
+      "Dondurulmuş Balık"
+    ],
+    "must": [
+      "uskumru",
+      "fileto"
+    ],
+    "not": [
+      "fume",
+      "marine",
+      "soslu"
+    ],
+    "size": [
+      300,
+      1200
+    ],
+    "note": "Donuk uskumru fileto paketi, 300 g–1,2 kg (markette fileto yalnız donuk satılıyor). Füme ve marine hariç. Kesif'te yalnız CarrefourSA ve BİM vardı."
+  },
+  {
+    "id": "ton-baligi-konserve",
+    "q": [
+      "ton balığı"
+    ],
+    "sub": [
+      "Ton Balığı Konserveleri"
+    ],
+    "must": [
+      "ton balig"
+    ],
+    "not": [
+      "acili",
+      "kinoa",
+      "fume",
+      "ac ye",
+      "poset",
+      "salata",
+      "misir",
+      "sebze",
+      "mama",
+      "kedi",
+      "organik",
+      "soslu"
+    ],
+    "size": [
+      105,
+      375
+    ],
+    "note": "Ayçiçek ya da zeytinyağlı ton konservesi; 2x160, 3x75 gibi çoklu kutular normal satış şekli olduğu için 140–500 g toplam kabul. Boy, başlıktaki net ağırlıktır (süzülmüş değil). Acılı, füme, poşet, salatalı hariç. Kutu net ağırlığı yazar; yağı süzülünce yaklaşık %75 kalır: yield 0.75.",
+    "yield": 0.75
+  },
+  {
+    "id": "kirmizi-mercimek",
+    "q": [
+      "kırmızı mercimek"
+    ],
+    "sub": [
+      "Kırmızı Mercimek"
+    ],
+    "must": [
+      "kirmizi mercimek"
+    ],
+    "not": [
+      "organik",
+      "glutensiz",
+      "makarna",
+      "cuval"
+    ],
+    "size": [
+      800,
+      2500
+    ],
+    "note": "Sade kırmızı mercimek (futbol ya da yaprak), 800 g–2,5 kg. Organik ve 25 kg çuval hariç. Kaynak: kesif.txt."
+  },
+  {
+    "id": "yesil-mercimek",
+    "q": [
+      "yeşil mercimek"
+    ],
+    "sub": [
+      "Yeşil Mercimek"
+    ],
+    "must": [
+      "yesil mercimek"
+    ],
+    "not": [
+      "organik",
+      "makarna",
+      "penne",
+      "cuval"
+    ],
+    "size": [
+      800,
+      2500
+    ],
+    "note": "Sade yeşil mercimek, 800 g–2,5 kg. Organik, mercimek makarnası ve çuval hariç. Kaynak: kesif.txt."
+  },
+  {
+    "id": "kuru-nohut",
+    "q": [
+      "nohut"
+    ],
+    "sub": [
+      "Nohut"
+    ],
+    "must": [
+      "nohut"
+    ],
+    "not": [
+      "haslanmis",
+      "konserve",
+      "bulgur",
+      "organik",
+      "leblebi",
+      "cuval",
+      "pilav",
+      "unu",
+      "humus",
+      "cips",
+      "kavrulmus",
+      "atistirmalik"
+    ],
+    "size": [
+      800,
+      2500
+    ],
+    "note": "Kuru nohut (koçbaşı dahil), 800 g–2,5 kg. Haşlanmış/konserve, nohut unu, leblebi, humus hariç. \"Nohut\" alt kategorisi kesif'te yalnız 1 üründü (\"kuru nohut\" araması dar); \"nohut\" aramasıyla daha çok ürün gelmesi bekleniyor, denenmedi."
+  },
+  {
+    "id": "kuru-fasulye",
+    "q": [
+      "kuru fasulye",
+      "dermason"
+    ],
+    "sub": [
+      "Kuru Fasulye"
+    ],
+    "must": [
+      "fasulye"
+    ],
+    "not": [
+      "haslanmis",
+      "konserve",
+      "etli",
+      "organik",
+      "meksika",
+      "barbunya",
+      "cuval"
+    ],
+    "size": [
+      800,
+      2500
+    ],
+    "note": "Kuru fasulye (dermason dahil), 800 g–2,5 kg. Haşlanmış/konserve, etli hazır yemek, barbunya, Meksika fasulyesi, organik hariç. Kaynak: kesif.txt."
+  },
+  {
+    "id": "pilavlik-bulgur",
+    "q": [
+      "pilavlık bulgur"
+    ],
+    "sub": [
+      "Bulgur"
+    ],
+    "must": [
+      "pilavlik"
+    ],
+    "not": [
+      "organik",
+      "glutensiz",
+      "sehriyeli",
+      "kepekli",
+      "domatesli",
+      "hazir",
+      "pilavi",
+      "cuval"
+    ],
+    "size": [
+      800,
+      2500
+    ],
+    "note": "Sade pilavlık bulgur (iri/ince/tam tane), 800 g–2,5 kg. Şehriyeli, domatesli, kepekli, glutensiz, organik ve 5 kg hariç. Kaynak: kesif.txt."
+  }
+]

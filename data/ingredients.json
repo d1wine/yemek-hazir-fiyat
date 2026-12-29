@@ -1,0 +1,1712 @@
+[
+  {
+    "id": "yumurta",
+    "name": "Yumurta",
+    "unit": "adet",
+    "pack": 10,
+    "price": 85,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "egg"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "sut",
+    "name": "Süt",
+    "unit": "ml",
+    "pack": 1000,
+    "price": 38,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "yogurt",
+    "name": "Yoğurt",
+    "unit": "g",
+    "pack": 1000,
+    "price": 58,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "suzme-yogurt",
+    "name": "Süzme Yoğurt",
+    "unit": "g",
+    "pack": 500,
+    "price": 62,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "ayran",
+    "name": "Ayran",
+    "unit": "ml",
+    "pack": 1000,
+    "price": 34,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "beyaz-peynir",
+    "name": "Beyaz Peynir",
+    "unit": "g",
+    "pack": 500,
+    "price": 135,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "kasar-peyniri",
+    "name": "Kaşar Peyniri",
+    "unit": "g",
+    "pack": 400,
+    "price": 145,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "lor-peyniri",
+    "name": "Lor Peyniri",
+    "unit": "g",
+    "pack": 500,
+    "price": 75,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "labne",
+    "name": "Labne Peyniri",
+    "unit": "g",
+    "pack": 200,
+    "price": 48,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "tereyagi",
+    "name": "Tereyağı",
+    "unit": "g",
+    "pack": 250,
+    "price": 115,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "badem-sutu",
+    "name": "Şekersiz Badem Sütü",
+    "unit": "ml",
+    "pack": 1000,
+    "price": 68,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "nuts"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "siyah-zeytin",
+    "name": "Siyah Zeytin",
+    "unit": "g",
+    "pack": 400,
+    "price": 88,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "tahin",
+    "name": "Tahin",
+    "unit": "g",
+    "pack": 300,
+    "price": 88,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "sesame"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "uzum-pekmezi",
+    "name": "Üzüm Pekmezi",
+    "unit": "g",
+    "pack": 380,
+    "price": 75,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "bal",
+    "name": "Çiçek Balı",
+    "unit": "g",
+    "pack": 350,
+    "price": 135,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "tavuk-gogsu",
+    "name": "Tavuk Göğsü",
+    "unit": "g",
+    "pack": 500,
+    "price": 115,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "tavuk-but",
+    "name": "Kemiksiz Tavuk But",
+    "unit": "g",
+    "pack": 500,
+    "price": 95,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "dana-kiyma",
+    "name": "Dana Kıyma",
+    "unit": "g",
+    "pack": 250,
+    "price": 155,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "dana-kusbasi",
+    "name": "Dana Kuşbaşı",
+    "unit": "g",
+    "pack": 250,
+    "price": 175,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "sucuk",
+    "name": "Dana Sucuk",
+    "unit": "g",
+    "pack": 200,
+    "price": 125,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "hamsi",
+    "name": "Temizlenmiş Hamsi",
+    "unit": "g",
+    "pack": 500,
+    "price": 115,
+    "category": "Et, tavuk ve balık",
+    "allergens": [
+      "fish"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "uskumru-fileto",
+    "name": "Uskumru Fileto",
+    "unit": "g",
+    "pack": 500,
+    "price": 155,
+    "category": "Et, tavuk ve balık",
+    "allergens": [
+      "fish"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "ton-baligi-konserve",
+    "name": "Konserve Ton Balığı (süzülmüş)",
+    "unit": "g",
+    "pack": 160,
+    "price": 85,
+    "category": "Et, tavuk ve balık",
+    "allergens": [
+      "fish"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "kirmizi-mercimek",
+    "name": "Kırmızı Mercimek",
+    "unit": "g",
+    "pack": 1000,
+    "price": 52,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "yesil-mercimek",
+    "name": "Yeşil Mercimek",
+    "unit": "g",
+    "pack": 1000,
+    "price": 65,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kuru-nohut",
+    "name": "Kuru Nohut",
+    "unit": "g",
+    "pack": 1000,
+    "price": 72,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kuru-fasulye",
+    "name": "Kuru Fasulye",
+    "unit": "g",
+    "pack": 1000,
+    "price": 78,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "pilavlik-bulgur",
+    "name": "Pilavlık Bulgur",
+    "unit": "g",
+    "pack": 1000,
+    "price": 36,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "ince-bulgur",
+    "name": "Köftelik İnce Bulgur",
+    "unit": "g",
+    "pack": 1000,
+    "price": 38,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "baldo-pirinc",
+    "name": "Baldo Pirinç",
+    "unit": "g",
+    "pack": 1000,
+    "price": 68,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "karabugday",
+    "name": "Karabuğday",
+    "unit": "g",
+    "pack": 500,
+    "price": 58,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "makarna",
+    "name": "Makarna",
+    "unit": "g",
+    "pack": 500,
+    "price": 24,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "tam-bugday-makarna",
+    "name": "Tam Buğday Makarna",
+    "unit": "g",
+    "pack": 500,
+    "price": 36,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "arpa-sehriye",
+    "name": "Arpa Şehriye",
+    "unit": "g",
+    "pack": 500,
+    "price": 26,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "eriste",
+    "name": "Ev Tipi Erişte",
+    "unit": "g",
+    "pack": 500,
+    "price": 48,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "yulaf-ezmesi",
+    "name": "Yulaf Ezmesi",
+    "unit": "g",
+    "pack": 500,
+    "price": 42,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "tarhana",
+    "name": "Kuru Tarhana",
+    "unit": "g",
+    "pack": 500,
+    "price": 85,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "bugday-unu",
+    "name": "Buğday Unu",
+    "unit": "g",
+    "pack": 1000,
+    "price": 32,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "misir-unu",
+    "name": "Mısır Unu",
+    "unit": "g",
+    "pack": 500,
+    "price": 32,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "nohut-unu",
+    "name": "Nohut Unu",
+    "unit": "g",
+    "pack": 500,
+    "price": 55,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "galeta-unu",
+    "name": "Galeta Unu",
+    "unit": "g",
+    "pack": 250,
+    "price": 24,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "haslanmis-nohut",
+    "name": "Haşlanmış Nohut (süzülmüş)",
+    "unit": "g",
+    "pack": 240,
+    "price": 32,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "haslanmis-fasulye",
+    "name": "Haşlanmış Kuru Fasulye (süzülmüş)",
+    "unit": "g",
+    "pack": 240,
+    "price": 34,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "haslanmis-mercimek",
+    "name": "Haşlanmış Yeşil Mercimek (süzülmüş)",
+    "unit": "g",
+    "pack": 240,
+    "price": 34,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "konserve-misir",
+    "name": "Konserve Mısır (süzülmüş)",
+    "unit": "g",
+    "pack": 220,
+    "price": 32,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "tursu-salatalik",
+    "name": "Salatalık Turşusu (süzülmüş)",
+    "unit": "g",
+    "pack": 350,
+    "price": 42,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [
+      "mustard",
+      "sulphites"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "tam-bugday-ekmek",
+    "name": "Tam Buğday Tost Ekmeği",
+    "unit": "g",
+    "pack": 500,
+    "price": 45,
+    "category": "Ekmek ve unlu mamuller",
+    "allergens": [
+      "gluten",
+      "soy"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "lavas",
+    "name": "Lavaş Ekmeği",
+    "unit": "adet",
+    "pack": 6,
+    "price": 42,
+    "category": "Ekmek ve unlu mamuller",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "yufka",
+    "name": "Günlük Yufka",
+    "unit": "adet",
+    "pack": 3,
+    "price": 54,
+    "category": "Ekmek ve unlu mamuller",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "pirinc-patlagi",
+    "name": "Sade Pirinç Patlağı",
+    "unit": "adet",
+    "pack": 14,
+    "price": 32,
+    "category": "Ekmek ve unlu mamuller",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "domates",
+    "name": "Domates",
+    "unit": "g",
+    "pack": 500,
+    "price": 28,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "salatalik",
+    "name": "Salatalık",
+    "unit": "g",
+    "pack": 500,
+    "price": 25,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kuru-sogan",
+    "name": "Kuru Soğan",
+    "unit": "g",
+    "pack": 1000,
+    "price": 22,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "taze-sogan",
+    "name": "Taze Soğan",
+    "unit": "g",
+    "pack": 150,
+    "price": 22,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "sarimsak",
+    "name": "Sarımsak",
+    "unit": "g",
+    "pack": 100,
+    "price": 30,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "patates",
+    "name": "Patates",
+    "unit": "g",
+    "pack": 1000,
+    "price": 24,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "havuc",
+    "name": "Havuç",
+    "unit": "g",
+    "pack": 500,
+    "price": 18,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "yesil-biber",
+    "name": "Yeşil Sivri Biber",
+    "unit": "g",
+    "pack": 250,
+    "price": 22,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kapya-biber",
+    "name": "Kapya Biber",
+    "unit": "g",
+    "pack": 250,
+    "price": 24,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "patlican",
+    "name": "Patlıcan",
+    "unit": "g",
+    "pack": 500,
+    "price": 28,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kabak",
+    "name": "Sakız Kabağı",
+    "unit": "g",
+    "pack": 500,
+    "price": 24,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "ispanak",
+    "name": "Ispanak",
+    "unit": "g",
+    "pack": 500,
+    "price": 32,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "pirasa",
+    "name": "Pırasa",
+    "unit": "g",
+    "pack": 500,
+    "price": 25,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kereviz",
+    "name": "Kereviz",
+    "unit": "g",
+    "pack": 500,
+    "price": 35,
+    "category": "Sebze ve meyve",
+    "allergens": [
+      "celery"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "karnabahar",
+    "name": "Karnabahar",
+    "unit": "g",
+    "pack": 500,
+    "price": 28,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "brokoli",
+    "name": "Brokoli",
+    "unit": "g",
+    "pack": 500,
+    "price": 38,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "taze-fasulye",
+    "name": "Taze Fasulye",
+    "unit": "g",
+    "pack": 500,
+    "price": 42,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "mantar",
+    "name": "Kültür Mantarı",
+    "unit": "g",
+    "pack": 400,
+    "price": 55,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "marul",
+    "name": "Kıvırcık Marul",
+    "unit": "g",
+    "pack": 350,
+    "price": 30,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "maydanoz",
+    "name": "Maydanoz",
+    "unit": "g",
+    "pack": 60,
+    "price": 15,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "dereotu",
+    "name": "Dereotu",
+    "unit": "g",
+    "pack": 60,
+    "price": 15,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "limon",
+    "name": "Limon",
+    "unit": "adet",
+    "pack": 4,
+    "price": 32,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "elma",
+    "name": "Elma",
+    "unit": "adet",
+    "pack": 4,
+    "price": 38,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "muz",
+    "name": "Muz",
+    "unit": "adet",
+    "pack": 4,
+    "price": 52,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "portakal",
+    "name": "Portakal",
+    "unit": "adet",
+    "pack": 4,
+    "price": 36,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "zeytinyagi",
+    "name": "Zeytinyağı",
+    "unit": "ml",
+    "pack": 500,
+    "price": 155,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "aycicek-yagi",
+    "name": "Ayçiçek Yağı",
+    "unit": "ml",
+    "pack": 1000,
+    "price": 88,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "domates-salcasi",
+    "name": "Domates Salçası",
+    "unit": "g",
+    "pack": 400,
+    "price": 42,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "biber-salcasi",
+    "name": "Biber Salçası",
+    "unit": "g",
+    "pack": 400,
+    "price": 52,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "nar-eksisi",
+    "name": "Nar Ekşisi",
+    "unit": "ml",
+    "pack": 250,
+    "price": 55,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [
+      "sulphites"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "tuz",
+    "name": "Sofra Tuzu",
+    "unit": "g",
+    "pack": 750,
+    "price": 18,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "karabiber",
+    "name": "Karabiber",
+    "unit": "g",
+    "pack": 50,
+    "price": 28,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "pul-biber",
+    "name": "Pul Biber",
+    "unit": "g",
+    "pack": 70,
+    "price": 25,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kirmizi-toz-biber",
+    "name": "Tatlı Kırmızı Toz Biber",
+    "unit": "g",
+    "pack": 70,
+    "price": 25,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kimyon",
+    "name": "Kimyon",
+    "unit": "g",
+    "pack": 50,
+    "price": 26,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kuru-nane",
+    "name": "Kuru Nane",
+    "unit": "g",
+    "pack": 40,
+    "price": 22,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kekik",
+    "name": "Kekik",
+    "unit": "g",
+    "pack": 40,
+    "price": 22,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "sumak",
+    "name": "Sumak",
+    "unit": "g",
+    "pack": 60,
+    "price": 25,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "tarcin",
+    "name": "Tarçın",
+    "unit": "g",
+    "pack": 50,
+    "price": 28,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "zerdecal",
+    "name": "Zerdeçal",
+    "unit": "g",
+    "pack": 50,
+    "price": 26,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kabartma-tozu",
+    "name": "Kabartma Tozu",
+    "unit": "g",
+    "pack": 50,
+    "price": 18,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "ceviz-ici",
+    "name": "Ceviz İçi",
+    "unit": "g",
+    "pack": 150,
+    "price": 95,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "nuts"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "cig-badem",
+    "name": "Çiğ Badem",
+    "unit": "g",
+    "pack": 150,
+    "price": 95,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "nuts"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "fistik-ezmesi",
+    "name": "Şekersiz Fıstık Ezmesi",
+    "unit": "g",
+    "pack": 350,
+    "price": 115,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "peanut"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "hurma",
+    "name": "Hurma",
+    "unit": "g",
+    "pack": 250,
+    "price": 75,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kuru-uzum",
+    "name": "Kuru Üzüm",
+    "unit": "g",
+    "pack": 250,
+    "price": 55,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "sulphites"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "chia-tohumu",
+    "name": "Chia Tohumu",
+    "unit": "g",
+    "pack": 150,
+    "price": 55,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kakao",
+    "name": "Kakao",
+    "unit": "g",
+    "pack": 100,
+    "price": 48,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "toz-seker",
+    "name": "Toz Şeker",
+    "unit": "g",
+    "pack": 1000,
+    "price": 45,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "misir-nisastasi",
+    "name": "Mısır Nişastası",
+    "unit": "g",
+    "pack": 200,
+    "price": 28,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "irmik",
+    "name": "İrmik",
+    "unit": "g",
+    "pack": 500,
+    "price": 32,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "kuru-barbunya",
+    "name": "Kuru Barbunya",
+    "unit": "g",
+    "pack": 1000,
+    "price": 110,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "bezelye",
+    "name": "Bezelye (dondurulmuş)",
+    "unit": "g",
+    "pack": 450,
+    "price": 55,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "bamya",
+    "name": "Bamya (dondurulmuş)",
+    "unit": "g",
+    "pack": 450,
+    "price": 85,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "asma-yapragi",
+    "name": "Salamura Asma Yaprağı",
+    "unit": "g",
+    "pack": 400,
+    "price": 75,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "dolmalik-biber",
+    "name": "Dolmalık Biber",
+    "unit": "g",
+    "pack": 500,
+    "price": 40,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "beyaz-lahana",
+    "name": "Beyaz Lahana",
+    "unit": "g",
+    "pack": 1000,
+    "price": 25,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kirmizi-lahana",
+    "name": "Kırmızı Lahana",
+    "unit": "g",
+    "pack": 500,
+    "price": 25,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "semizotu",
+    "name": "Semizotu",
+    "unit": "g",
+    "pack": 250,
+    "price": 30,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "balkabagi",
+    "name": "Balkabağı",
+    "unit": "g",
+    "pack": 1000,
+    "price": 45,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "cipura-fileto",
+    "name": "Çipura Fileto",
+    "unit": "g",
+    "pack": 300,
+    "price": 185,
+    "category": "Et, tavuk ve balık",
+    "allergens": [
+      "fish"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "hindi-gogsu",
+    "name": "Hindi göğsü",
+    "unit": "g",
+    "pack": 500,
+    "price": 165,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "hindi-fume",
+    "name": "Hindi füme",
+    "unit": "g",
+    "pack": 150,
+    "price": 85,
+    "category": "Et, tavuk ve balık",
+    "allergens": [
+      "milk",
+      "soy"
+    ],
+    "animal": "meat"
+  },
+  {
+    "id": "dana-biftek",
+    "name": "Dana biftek",
+    "unit": "g",
+    "pack": 250,
+    "price": 225,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "dana-cigeri",
+    "name": "Dana ciğeri",
+    "unit": "g",
+    "pack": 500,
+    "price": 190,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "somon-fileto",
+    "name": "Somon fileto",
+    "unit": "g",
+    "pack": 300,
+    "price": 260,
+    "category": "Et, tavuk ve balık",
+    "allergens": [
+      "fish"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "levrek-fileto",
+    "name": "Levrek fileto",
+    "unit": "g",
+    "pack": 300,
+    "price": 210,
+    "category": "Et, tavuk ve balık",
+    "allergens": [
+      "fish"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "karides",
+    "name": "Ayıklanmış karides",
+    "unit": "g",
+    "pack": 300,
+    "price": 230,
+    "category": "Et, tavuk ve balık",
+    "allergens": [
+      "shellfish"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "tofu",
+    "name": "Tofu",
+    "unit": "g",
+    "pack": 250,
+    "price": 120,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [
+      "soy"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "hellim",
+    "name": "Hellim peyniri",
+    "unit": "g",
+    "pack": 200,
+    "price": 140,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "dil-peyniri",
+    "name": "Dil peyniri",
+    "unit": "g",
+    "pack": 200,
+    "price": 105,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "kefir",
+    "name": "Kefir",
+    "unit": "ml",
+    "pack": 1000,
+    "price": 68,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "yumurta-beyazi",
+    "name": "Pastörize yumurta beyazı",
+    "unit": "ml",
+    "pack": 500,
+    "price": 95,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "egg"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "krema",
+    "name": "Sıvı krema",
+    "unit": "ml",
+    "pack": 200,
+    "price": 55,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "protein-tozu",
+    "name": "Sade protein tozu",
+    "unit": "g",
+    "pack": 400,
+    "price": 650,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "milk",
+      "soy"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "kinoa",
+    "name": "Kinoa",
+    "unit": "g",
+    "pack": 250,
+    "price": 85,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kadayif",
+    "name": "Tel kadayıf",
+    "unit": "g",
+    "pack": 400,
+    "price": 75,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "gullac-yapragi",
+    "name": "Güllaç yaprağı",
+    "unit": "g",
+    "pack": 200,
+    "price": 70,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "asurelik-bugday",
+    "name": "Aşurelik buğday",
+    "unit": "g",
+    "pack": 1000,
+    "price": 45,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "cilek",
+    "name": "Çilek",
+    "unit": "g",
+    "pack": 500,
+    "price": 90,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "ayva",
+    "name": "Ayva",
+    "unit": "adet",
+    "pack": 3,
+    "price": 60,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "avokado",
+    "name": "Avokado",
+    "unit": "adet",
+    "pack": 1,
+    "price": 45,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "findik",
+    "name": "Fındık içi",
+    "unit": "g",
+    "pack": 150,
+    "price": 120,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "nuts"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "kabak-cekirdegi",
+    "name": "Kabak çekirdeği içi",
+    "unit": "g",
+    "pack": 150,
+    "price": 85,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "susam",
+    "name": "Susam",
+    "unit": "g",
+    "pack": 100,
+    "price": 35,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [
+      "sesame"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "hindistan-cevizi",
+    "name": "Hindistan cevizi rendesi",
+    "unit": "g",
+    "pack": 100,
+    "price": 35,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "sulphites"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "kuru-kayisi",
+    "name": "Kuru kayısı",
+    "unit": "g",
+    "pack": 250,
+    "price": 95,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "sulphites"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "petibor-biskuvi",
+    "name": "Petibör bisküvi",
+    "unit": "g",
+    "pack": 400,
+    "price": 48,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "gluten",
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "bitter-cikolata",
+    "name": "Bitter çikolata",
+    "unit": "g",
+    "pack": 80,
+    "price": 60,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "milk",
+      "soy"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "vanilin",
+    "name": "Şekerli vanilin",
+    "unit": "g",
+    "pack": 25,
+    "price": 15,
+    "category": "Yağ, salça ve baharat",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "soya-sosu",
+    "name": "Soya sosu",
+    "unit": "ml",
+    "pack": 150,
+    "price": 48,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "hardal",
+    "name": "Hardal",
+    "unit": "g",
+    "pack": 200,
+    "price": 38,
+    "category": "Konserve ve hazır ürünler",
+    "allergens": [
+      "mustard"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "hazir-kahve",
+    "name": "Hazır kahve (çözünebilir)",
+    "unit": "g",
+    "pack": 100,
+    "price": 130,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kedi-dili",
+    "name": "Kedi dili bisküvi",
+    "unit": "g",
+    "pack": 200,
+    "price": 60,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "gluten",
+      "egg"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "antep-fistigi",
+    "name": "Antep fıstığı içi",
+    "unit": "g",
+    "pack": 100,
+    "price": 150,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "nuts"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "kuru-incir",
+    "name": "Kuru incir",
+    "unit": "g",
+    "pack": 250,
+    "price": 110,
+    "category": "Kuruyemiş ve atıştırmalık",
+    "allergens": [
+      "sulphites"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "orman-meyvesi",
+    "name": "Dondurulmuş orman meyvesi",
+    "unit": "g",
+    "pack": 400,
+    "price": 135,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "visne",
+    "name": "Dondurulmuş vişne",
+    "unit": "g",
+    "pack": 400,
+    "price": 95,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "tatli-patates",
+    "name": "Tatlı patates",
+    "unit": "g",
+    "pack": 500,
+    "price": 65,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "enginar",
+    "name": "Enginar (temizlenmiş)",
+    "unit": "adet",
+    "pack": 4,
+    "price": 130,
+    "category": "Sebze ve meyve",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "milfoy",
+    "name": "Milföy hamuru",
+    "unit": "g",
+    "pack": 500,
+    "price": 85,
+    "category": "Ekmek ve unlu mamuller",
+    "allergens": [
+      "gluten"
+    ],
+    "animal": "vegan"
+  },
+  {
+    "id": "mozzarella",
+    "name": "Mozzarella",
+    "unit": "g",
+    "pack": 200,
+    "price": 110,
+    "category": "Süt ve kahvaltılık",
+    "allergens": [
+      "milk"
+    ],
+    "animal": "vegetarian"
+  },
+  {
+    "id": "pastirma",
+    "name": "Pastırma",
+    "unit": "g",
+    "pack": 80,
+    "price": 140,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "kuzu-kusbasi",
+    "name": "Kuzu kuşbaşı",
+    "unit": "g",
+    "pack": 500,
+    "price": 480,
+    "category": "Et, tavuk ve balık",
+    "allergens": [],
+    "animal": "meat"
+  },
+  {
+    "id": "palamut",
+    "name": "Palamut",
+    "unit": "g",
+    "pack": 500,
+    "price": 220,
+    "category": "Et, tavuk ve balık",
+    "allergens": [
+      "fish"
+    ],
+    "animal": "fish"
+  },
+  {
+    "id": "mercimek-makarnasi",
+    "name": "Kırmızı mercimek makarnası",
+    "unit": "g",
+    "pack": 250,
+    "price": 85,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  },
+  {
+    "id": "kuru-borulce",
+    "name": "Kuru börülce",
+    "unit": "g",
+    "pack": 1000,
+    "price": 95,
+    "category": "Bakliyat ve tahıl",
+    "allergens": [],
+    "animal": "vegan"
+  }
+]

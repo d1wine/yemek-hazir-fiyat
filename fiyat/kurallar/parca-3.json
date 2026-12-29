@@ -1,0 +1,736 @@
+[
+  {
+    "id": "havuc",
+    "q": [
+      "havuç"
+    ],
+    "sub": [
+      "Kök Sebzeler"
+    ],
+    "must": [
+      "havuc"
+    ],
+    "not": [
+      "organik",
+      "bebek",
+      "suyu",
+      "mini",
+      "rende",
+      "dogranmis",
+      "julyen",
+      "siyah",
+      "mor"
+    ],
+    "loose": true,
+    "note": "Dökme kg havuç. A101 yalnız 350 g paket satıyor; premium değil, A101'in tek havucu olduğu için tutuldu (kg fiyatı daha yüksek çıkar)."
+  },
+  {
+    "id": "yesil-biber",
+    "q": [
+      "sivri biber",
+      "yeşil biber"
+    ],
+    "sub": [
+      "Biber"
+    ],
+    "any": [
+      "sivri",
+      "^yesil biber"
+    ],
+    "not": [
+      "kirmizi",
+      "organik",
+      "tursu",
+      "toz",
+      "pul",
+      "kozlenmis"
+    ],
+    "loose": true,
+    "note": "Sivri biber. BİM ve Tarım Kredi'nin adı yalnız 'Yeşil Biber 1 Kg' olan ürünü sivri sayıldı (fiyatı sivriyle aynı düzeyde). Çarliston, köy biberi, üçburun ve dolmalık ayrı çeşit olduğu için alınmadı."
+  },
+  {
+    "id": "kapya-biber",
+    "q": [
+      "kapya biber",
+      "kırmızı biber"
+    ],
+    "sub": [
+      "Biber"
+    ],
+    "any": [
+      "kapya",
+      "^kirmizi biber (1 kg|paket)"
+    ],
+    "not": [
+      "organik",
+      "kozlenmis",
+      "tursu",
+      "salca",
+      "toz",
+      "pul",
+      "sivri",
+      "dolma"
+    ],
+    "loose": true,
+    "note": "Kapya. Hakmar ve A101'de nitelemesiz 'Kırmızı Biber' (kg ya da 300 g paket) kapya sayıldı: Türkiye'de nitelemesiz kırmızı biber kapya tipidir, fiyatı da kapyayla aynı düzeyde. Kırmızı sivri ve kırmızı dolma (çarliston/bell) alınmadı."
+  },
+  {
+    "id": "patlican",
+    "q": [
+      "patlıcan"
+    ],
+    "sub": [
+      "Patlıcan"
+    ],
+    "must": [
+      "patlican"
+    ],
+    "not": [
+      "kuru",
+      "organik",
+      "kozlenmis",
+      "kozleme",
+      "dolma",
+      "ezme",
+      "salata",
+      "kizartma",
+      "karisim",
+      "mini"
+    ],
+    "loose": true,
+    "note": "Kemer, bostan ve nitelemesiz patlıcan hepsi alınır; zincir başına en ucuzu seçilir."
+  },
+  {
+    "id": "kabak",
+    "q": [
+      "kabak"
+    ],
+    "sub": [
+      "Kabak"
+    ],
+    "must": [
+      "kabak"
+    ],
+    "not": [
+      "bal",
+      "mini",
+      "organik",
+      "cicegi",
+      "cekirdek",
+      "dolmalik"
+    ],
+    "loose": true,
+    "note": "Nitelemesiz 'Kabak 1 Kg' Türkiye'de sakız kabağıdır, o yüzden 'Sakız Kabak' ile birlikte alındı. Bal kabağı ve mini kabak alınmadı."
+  },
+  {
+    "id": "ispanak",
+    "q": [
+      "ıspanak"
+    ],
+    "sub": [
+      "Yeşillikler"
+    ],
+    "must": [
+      "ispanak"
+    ],
+    "not": [
+      "organik",
+      "bebek",
+      "baby",
+      "yikanmis",
+      "dondurulmus"
+    ],
+    "loose": true,
+    "note": "Taze dökme ıspanak (alt kategori Yeşillikler, dondurulmuş ayrı kategoride). İstanbul'da yalnız Hakmar ve Tarım Kredi listeliyor."
+  },
+  {
+    "id": "pirasa",
+    "q": [
+      "pırasa"
+    ],
+    "sub": [
+      "Kök Sebzeler"
+    ],
+    "must": [
+      "pirasa"
+    ],
+    "not": [
+      "organik",
+      "mini",
+      "dondurulmus"
+    ],
+    "loose": true
+  },
+  {
+    "id": "kereviz",
+    "q": [
+      "kereviz"
+    ],
+    "sub": [
+      "Kök Sebzeler"
+    ],
+    "must": [
+      "kereviz"
+    ],
+    "not": [
+      "sap",
+      "yaprak",
+      "organik",
+      "konserve",
+      "kavanoz"
+    ],
+    "loose": true,
+    "note": "Kök kereviz varsayıldı (zeytinyağlı kereviz, 500 g). Sap kereviz alınmadı."
+  },
+  {
+    "id": "karnabahar",
+    "q": [
+      "karnabahar"
+    ],
+    "sub": [
+      "Karnabahar ve Brokoli"
+    ],
+    "must": [
+      "karnabahar"
+    ],
+    "not": [
+      "renkli",
+      "mor",
+      "mini",
+      "organik",
+      "dondurulmus"
+    ],
+    "loose": true
+  },
+  {
+    "id": "brokoli",
+    "q": [
+      "brokoli",
+      "brokkoli"
+    ],
+    "sub": [
+      "Karnabahar ve Brokoli"
+    ],
+    "must": [
+      "brok+oli"
+    ],
+    "not": [
+      "organik",
+      "dondurulmus",
+      "mini",
+      "filiz"
+    ],
+    "loose": true,
+    "note": "CarrefourSA ürünü 'Brokkoli' yazıyor; iki yazım da aranır."
+  },
+  {
+    "id": "taze-fasulye",
+    "q": [
+      "fasulye"
+    ],
+    "sub": [
+      "Taze Fasulye ve Börülce"
+    ],
+    "must": [
+      "fasulye"
+    ],
+    "not": [
+      "kuru",
+      "barbunya",
+      "borulce",
+      "organik",
+      "konserve",
+      "dondurulmus",
+      "zeytinyagli"
+    ],
+    "loose": true,
+    "note": "Taze fasulye kışın mevsim dışı; Aralık'ta İstanbul'da yalnız Tarım Kredi listeliyor ('Fasulye 1 Kg', alt kategori Taze Fasulye ve Börülce). Yazın çalı, ayşe kadın vb. adlar da aynı aramayla gelir."
+  },
+  {
+    "id": "mantar",
+    "q": [
+      "mantar"
+    ],
+    "sub": [
+      "Mantar"
+    ],
+    "must": [
+      "mantar"
+    ],
+    "not": [
+      "istiridye",
+      "kestane",
+      "kayin",
+      "borozan",
+      "izgara",
+      "kuru",
+      "shiitake",
+      "portobello",
+      "truf",
+      "organik",
+      "dilim",
+      "konserve",
+      "kavanoz",
+      "enoki",
+      "king",
+      "porcini",
+      "karisik"
+    ],
+    "loose": true,
+    "note": "Beyaz kültür mantarı (300/400 g kutu). Paketler 300-500 g arası değiştiği için fiyat kg'a çevrilip 400 g'a hesaplanır. Istiridye, kestane, ızgaralık iri mantar alınmadı. Son not listesi çalıştırılmadı; görülen adayları etkilemiyor."
+  },
+  {
+    "id": "marul",
+    "q": [
+      "marul",
+      "kıvırcık"
+    ],
+    "sub": [
+      "Yeşillikler"
+    ],
+    "any": [
+      "^kivircik",
+      "^marul"
+    ],
+    "not": [
+      "gobek",
+      "organik",
+      "iceberg",
+      "aysberg",
+      "lolo",
+      "kirmizi",
+      "mor",
+      "mini",
+      "paket",
+      "roka"
+    ],
+    "gPerPiece": 350,
+    "loose": true,
+    "note": "Marul adetle satılır ('1 Adet'); bir baş = bizim 350 g paket (gPerPiece 350), yani fiyat bir başın fiyatıdır. Kıvırcık az listeleniyor; nitelemesiz 'Marul' (göbek değil) da alındı, salata için aynı iş, fiyat düzeyi aynı. Göbek (iceberg) ve kırmızı/lolo alınmadı."
+  },
+  {
+    "id": "maydanoz",
+    "q": [
+      "maydanoz"
+    ],
+    "sub": [
+      "Yeşillikler"
+    ],
+    "must": [
+      "maydanoz"
+    ],
+    "not": [
+      "kuru",
+      "organik"
+    ],
+    "gPerPiece": 60,
+    "loose": true,
+    "note": "Bağ olarak satılır ('Maydanoz 1 Adet'); bizim 60 g = bir bağ (gPerPiece 60), fiyat bir bağın fiyatıdır."
+  },
+  {
+    "id": "dereotu",
+    "q": [
+      "dereotu"
+    ],
+    "sub": [
+      "Yeşillikler"
+    ],
+    "must": [
+      "dereotu"
+    ],
+    "not": [
+      "kuru",
+      "organik"
+    ],
+    "gPerPiece": 60,
+    "loose": true,
+    "note": "Bağ olarak satılır ('Dereotu 1 Adet'); bizim 60 g = bir bağ (gPerPiece 60), fiyat bir bağın fiyatıdır."
+  },
+  {
+    "id": "limon",
+    "q": [
+      "limon"
+    ],
+    "sub": [
+      "Narenciye"
+    ],
+    "must": [
+      "limon"
+    ],
+    "not": [
+      "ekonomik",
+      "organik",
+      "misket",
+      "lime",
+      "suyu",
+      "tuzu"
+    ],
+    "gPerPiece": 110,
+    "loose": true,
+    "note": "Kg ile satılır, bizde adet: orta boy limon ~110 g (kg'da ~9 adet). 'Ekonomik' (küçük/ikinci sınıf) file alınmadı. Limon aramasını su, deterjan, kolonya basmasın diye alt kategori Narenciye. Son hali denenmedi: ekonomik eklenince Migros düşer (İstanbul'daki tek limonu Ekonomik file)."
+  },
+  {
+    "id": "elma",
+    "q": [
+      "elma"
+    ],
+    "sub": [
+      "Elma"
+    ],
+    "must": [
+      "elma"
+    ],
+    "not": [
+      "ekonomik",
+      "gurme",
+      "pink lady",
+      "fuji",
+      "jazz",
+      "kanzi",
+      "organik",
+      "kurutulmus",
+      "kuru",
+      "cips",
+      "mini",
+      "sirke",
+      "suyu"
+    ],
+    "gPerPiece": 180,
+    "loose": true,
+    "note": "Kg ile satılır, bizde adet: orta boy elma ~180 g (kg'da ~5,5 adet). Yaygın çeşitler (starking, golden, granny smith, gala, kırmızı) alınır; pink lady, fuji, gurme ve 'ekonomik' (küçük/ikinci sınıf) alınmadı. Son hali denenmedi: ekonomik ve pink lady elenince BİM Gala 49 TL/kg, CarrefourSA Starking 59.95 TL/kg olur."
+  },
+  {
+    "id": "muz",
+    "q": [
+      "muz"
+    ],
+    "sub": [
+      "Muz"
+    ],
+    "must": [
+      "muz"
+    ],
+    "not": [
+      "organik",
+      "kurutulmus",
+      "kuru",
+      "bebek",
+      "mini",
+      "cips",
+      "aromali"
+    ],
+    "gPerPiece": 150,
+    "loose": true,
+    "note": "Kg ile satılır, bizde adet: ~150 g kabuklu muz. Yerli muz (daha küçük, ~120-140 g) ve ithal (~170-200 g) ikisi de alınır; çoğu zincirde ucuz olan yerli seçilir. 150 g ikisinin ortası, adet fiyatı ±%20 sapabilir."
+  },
+  {
+    "id": "portakal",
+    "q": [
+      "portakal"
+    ],
+    "sub": [
+      "Narenciye"
+    ],
+    "must": [
+      "portakal"
+    ],
+    "not": [
+      "sikma",
+      "kanli",
+      "organik",
+      "suyu",
+      "mandalina"
+    ],
+    "gPerPiece": 200,
+    "loose": true,
+    "note": "Kg ile satılır, bizde adet: orta boy portakal ~200 g (kg'da 5 adet). Sıkmalık (küçük, sulu, ucuz) ve kan portakalı alınmadı."
+  },
+  {
+    "id": "zeytinyagi",
+    "q": [
+      "sızma zeytinyağı",
+      "zeytinyağı"
+    ],
+    "sub": [
+      "Zeytinyağı"
+    ],
+    "must": [
+      "sizma"
+    ],
+    "not": [
+      "riviera",
+      "organik",
+      "erken hasat",
+      "erkence",
+      "gece hasadi",
+      "century",
+      "sprey",
+      "spray",
+      "aromali",
+      "limon",
+      "sarimsak",
+      "biberiye",
+      "feslegen",
+      "pomace",
+      "prina",
+      "tas baski",
+      "premium",
+      "gurme",
+      "ozel seri",
+      "teneke"
+    ],
+    "size": [
+      400,
+      1000
+    ],
+    "pages": 4,
+    "note": "Natürel sızma seçildi: zeytinyağlı yemek ve salata tariflerinde kastedilen ve bugün raflarda ana ürün olan budur. Riviera (rafine karışım, ~%15-25 ucuz) alınmadı. Ev boyu 400 ml-1 L; 2 L, 5 L ve teneke alınmadı. Erken hasat, organik, aromalı alınmadı."
+  },
+  {
+    "id": "aycicek-yagi",
+    "q": [
+      "ayçiçek yağı"
+    ],
+    "sub": [
+      "Ayçiçek Yağı"
+    ],
+    "must": [
+      "aycicek"
+    ],
+    "not": [
+      "organik",
+      "misir",
+      "kanola",
+      "findik",
+      "harman",
+      "karisim",
+      "kizartma",
+      "teneke",
+      "vitaminli",
+      "omega",
+      "acik",
+      "sprey"
+    ],
+    "size": [
+      1000,
+      2000
+    ],
+    "note": "Ev boyu 1-2 L. 4-5 L ve teneke alınmadı (birim fiyatı daha düşük ama hane alışverişinde 1-2 L şişe ölçüt alındı). Tarım Kredi'nin 'Açık Ayçiçek Yağı' (açık/dökme) ürünü standart şişe olmadığı için alınmadı. Son hali denenmedi: acik elenince Tarım Kredi Anadolu 2 Lt (233 TL) olur."
+  },
+  {
+    "id": "domates-salcasi",
+    "q": [
+      "domates salçası"
+    ],
+    "sub": [
+      "Domates Salçası"
+    ],
+    "must": [
+      "domates",
+      "salca"
+    ],
+    "not": [
+      "organik",
+      "tuzsuz",
+      "biber",
+      "karisik",
+      "koy",
+      "ev yapimi",
+      "gunes",
+      "aci"
+    ],
+    "size": [
+      300,
+      1000
+    ],
+    "note": "Ev boyu 300 g-1 kg (370 g kavanoz, 700 g cam, 830 g teneke). 1,5 kg ve 4 kg+ alınmadı. Karışık, köy, organik salça ve soyulmuş domates alınmadı. BİM'in adında domates geçmeyen düz 'Yurdum Salça 28-30 Briks' ürünü bu yüzden kaçar (BİM yine Sultan Gold/Tat ile eşleşir). Son hali çalıştırılmadı; denenen kurala yalnız salca şartı eklendi (yalnız Tat Soyulmuş Domates düşer, seçilmemişti)."
+  },
+  {
+    "id": "biber-salcasi",
+    "q": [
+      "biber salçası"
+    ],
+    "sub": [
+      "Biber Salçası"
+    ],
+    "must": [
+      "biber",
+      "salca"
+    ],
+    "not": [
+      "organik",
+      "tuzsuz",
+      "domates",
+      "karisik",
+      "koy",
+      "ev yapimi",
+      "gunes",
+      "aci"
+    ],
+    "size": [
+      300,
+      1000
+    ],
+    "note": "Tatlı (ya da nitelemesiz) biber salçası; acı alınmadı (fiyatı aynı düzeyde). Ev boyu 300 g-1 kg."
+  },
+  {
+    "id": "nar-eksisi",
+    "q": [
+      "nar ekşisi"
+    ],
+    "sub": [
+      "Nar Ekşisi"
+    ],
+    "must": [
+      "nar"
+    ],
+    "not": [
+      "organik",
+      "sumak",
+      "sos"
+    ],
+    "size": [
+      200,
+      1000
+    ],
+    "note": "Alt kategori Nar Ekşisi: neredeyse hepsi '%100 nar ekşisi'. Ucuz 'nar ekşili sos' (glikozlu) bu kategoride değil, alınmadı. Gramla satılanlar (330 g, 350 g) alınmadı: yoğunluk ~1,3 olduğu için g=ml saymak fiyatı ~%30 düşük gösterirdi."
+  },
+  {
+    "id": "tuz",
+    "q": [
+      "sofra tuzu",
+      "tuz"
+    ],
+    "sub": [
+      "Sofra Tuzu"
+    ],
+    "must": [
+      "tuz"
+    ],
+    "not": [
+      "himalaya",
+      "kaynak",
+      "deniz",
+      "kaya",
+      "degirmen",
+      "ogutme",
+      "sofrada",
+      "yaprak",
+      "sodyum",
+      "violet",
+      "maldon",
+      "tuzluk",
+      "organik",
+      "aromali",
+      "baharat",
+      "iyotsuz",
+      "kosher",
+      "pembe",
+      "siyah",
+      "tutsulenmis",
+      "lavanta",
+      "limon"
+    ],
+    "size": [
+      500,
+      1500
+    ],
+    "low": 0.15,
+    "note": "Düz iyotlu sofra tuzu, 500 g-1,5 kg. Market markalı 750 g tuz gerçekten ~12 TL (16 TL/kg); Billur gibi markalı kartonlar ~90-130 TL/kg olduğu için ortanca yükseliyor ve varsayılan low 0.35 gerçek ucuz tuzları atıyordu, o yüzden low 0.15. Himalaya, kaynak, deniz, kaya, değirmen tuzları alınmadı."
+  },
+  {
+    "id": "karabiber",
+    "q": [
+      "karabiber"
+    ],
+    "sub": [
+      "Karabiber"
+    ],
+    "must": [
+      "karabiber"
+    ],
+    "not": [
+      "tane",
+      "degirmen",
+      "organik",
+      "set",
+      "cips",
+      "beyaz",
+      "yesil",
+      "pembe",
+      "renkli",
+      "karisik",
+      "aromali",
+      "limon",
+      "tuz"
+    ],
+    "size": [
+      40,
+      130
+    ],
+    "note": "Toz (öğütülmüş) karabiber, 40-130 g paket. Tane ve değirmenli alınmadı; 200 g+ ve kg ile açık satılan alınmadı."
+  },
+  {
+    "id": "pul-biber",
+    "q": [
+      "pul biber"
+    ],
+    "sub": [
+      "Pul Biber"
+    ],
+    "must": [
+      "pul"
+    ],
+    "not": [
+      "isot",
+      "organik",
+      "ekstra",
+      "tatli",
+      "maras",
+      "urfa",
+      "yaprak",
+      "tane",
+      "karisik"
+    ],
+    "size": [
+      40,
+      130
+    ],
+    "note": "Düz pul biber (nitelemesiz ya da 'acı'), 40-130 g. İsot, ekstra acı, tatlı pul ve Maraş/Urfa özel ürünleri alınmadı."
+  },
+  {
+    "id": "kirmizi-toz-biber",
+    "q": [
+      "toz biber",
+      "tatlı biber",
+      "kırmızı biber"
+    ],
+    "sub": [
+      "Kırmızı Toz Biber",
+      "Biber"
+    ],
+    "any": [
+      "toz",
+      "ogutulmus",
+      "paprika",
+      "^[a-z]+ tatli biber [0-9]"
+    ],
+    "not": [
+      "(^|[^a-z])aci(?!/tatli)",
+      "acili",
+      "isot",
+      "pul",
+      "organik",
+      "fume",
+      "is(?:li|te)",
+      "tutsulenmis",
+      "yaprak",
+      "karisik"
+    ],
+    "size": [
+      40,
+      130
+    ],
+    "note": "Tatlı toz kırmızı biber, 40-130 g. CarrefourSA'nın kendi markası yanlışlıkla taze 'Biber' alt kategorisinde, o yüzden o kategori de aranır (taze biberler 'toz/öğütülmüş' ve boy şartından geçemez). BİM'in tek ürünü 'Destan Acı/Tatlı' iki çeşidi tek kayıtta topluyor, tutuldu. Acı toz alınmadı."
+  }
+]

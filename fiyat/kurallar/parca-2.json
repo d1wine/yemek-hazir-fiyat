@@ -1,0 +1,800 @@
+[
+  {
+    "id": "ince-bulgur",
+    "q": [
+      "köftelik bulgur",
+      "ince bulgur"
+    ],
+    "sub": [
+      "Bulgur"
+    ],
+    "must": [
+      "bulgur"
+    ],
+    "any": [
+      "koftelik",
+      "ince"
+    ],
+    "not": [
+      "pilavlik",
+      "organik",
+      "esmer",
+      "siyez",
+      "glutensiz",
+      "karakilcik",
+      "firik"
+    ],
+    "size": [
+      800,
+      2500
+    ],
+    "note": "Sarı köftelik/ince bulgur (çiğ köftelik ve içli köftelik dahil). Esmer, siyez, karakılçık gibi özel buğdaylar ve 25 kg çuval dışarıda."
+  },
+  {
+    "id": "baldo-pirinc",
+    "q": [
+      "baldo pirinç"
+    ],
+    "sub": [
+      "Pirinçler"
+    ],
+    "must": [
+      "baldo"
+    ],
+    "not": [
+      "organik",
+      "kepekli",
+      "esmer"
+    ],
+    "size": [
+      800,
+      2500
+    ],
+    "note": "1-2,5 kg paketler; 5 kg dışarıda. Gönen/Trakya/vitaminli baldo hepsi kabul, zincirde en ucuz kg fiyatı seçilir."
+  },
+  {
+    "id": "karabugday",
+    "q": [
+      "karabuğday"
+    ],
+    "must": [
+      "karabugday"
+    ],
+    "not": [
+      "patlag",
+      "unu",
+      "ekmeg",
+      "ekmek",
+      "cips",
+      "penne",
+      "makarna",
+      "granola",
+      "kraker",
+      "organik",
+      "bebek",
+      "musli",
+      "gevreg",
+      "keten"
+    ],
+    "size": [
+      400,
+      1100
+    ],
+    "note": "Tane karabuğday (greçka). Patlak, un, ekmek, cips elenir. Çoğu zincir satmıyor; genelde yalnız Migros ve CarrefourSA."
+  },
+  {
+    "id": "makarna",
+    "q": [
+      "makarna"
+    ],
+    "sub": [
+      "Burgu Makarna",
+      "Spagetti",
+      "Penne Makarna",
+      "Fiyonk Makarna",
+      "Yüksük Makarna",
+      "Kelebek Makarna",
+      "Boncuk Makarna",
+      "Dirsek Makarna",
+      "Midye ve Deniz Kabuğu Makarna"
+    ],
+    "not": [
+      "tam bugday",
+      "glutensiz",
+      "organik",
+      "mercimek",
+      "nohut",
+      "sebzeli",
+      "protein",
+      "kepekli",
+      "ruseym",
+      "siyez",
+      "karabugday",
+      "kinoa",
+      "bebek",
+      "cocuk",
+      "yumurtali",
+      "pirinc"
+    ],
+    "size": [
+      400,
+      1100
+    ],
+    "pages": 5,
+    "note": "Sade kuru makarna, yaygın şekiller (burgu, spagetti, kalem, fiyonk...). Tam buğday, glutensiz, baklagilli, yumurtalı ve 5 kg elenir."
+  },
+  {
+    "id": "tam-bugday-makarna",
+    "q": [
+      "tam buğday makarna",
+      "tam buğday spagetti",
+      "tam buğday"
+    ],
+    "must": [
+      "tam bugday"
+    ],
+    "any": [
+      "makarna",
+      "spag",
+      "penne",
+      "fusilli",
+      "burgu",
+      "kalem",
+      "kelebek",
+      "linguine",
+      "tagliatelle"
+    ],
+    "not": [
+      "organik",
+      "glutensiz",
+      "protein",
+      "unu",
+      "ekmeg",
+      "ekmek",
+      "bulgur",
+      "kraker",
+      "biskuvi",
+      "eriste",
+      "lavas"
+    ],
+    "size": [
+      300,
+      1100
+    ],
+    "note": "Tam buğday paketleri çoğunlukla 350-400 g; aralık buna göre geniş. A101, Hakmar ve Tarım Kredi'de çoğu zaman yok."
+  },
+  {
+    "id": "arpa-sehriye",
+    "q": [
+      "arpa şehriye"
+    ],
+    "sub": [
+      "Şehriye"
+    ],
+    "must": [
+      "arpa"
+    ],
+    "not": [
+      "organik",
+      "sebzeli",
+      "ruseym",
+      "tam bugday",
+      "glutensiz"
+    ],
+    "size": [
+      400,
+      1100
+    ],
+    "note": "500 g paketler; 5 kg dışarıda."
+  },
+  {
+    "id": "eriste",
+    "q": [
+      "erişte",
+      "yumurtalı erişte",
+      "ev eriştesi"
+    ],
+    "must": [
+      "eriste"
+    ],
+    "any": [
+      "yumurtali",
+      "ev tipi",
+      "ev usulu",
+      "ev eriste",
+      "koy",
+      "beypazari",
+      "el yapimi"
+    ],
+    "not": [
+      "noodle",
+      "cin",
+      "kore",
+      "aromali",
+      "hazir",
+      "kizarmis",
+      "kavrulmus",
+      "nohutlu",
+      "mercimekli",
+      "sebzeli",
+      "ispanakli",
+      "tam bugday",
+      "organik",
+      "glutensiz",
+      "manti",
+      "corba"
+    ],
+    "size": [
+      300,
+      1100
+    ],
+    "note": "Malzeme 'Ev Tipi Erişte' ve yumurta alerjeni taşıyor; bu yüzden yalnız yumurtalı/ev tipi erişte kabul. Makarna fabrikalarının yumurtasız 'Erişte'si (Migros, Arbella, Filiz sade, Cardella) ayrı ürün sayılıp elenir; onlar kg başına yaklaşık yarı fiyat."
+  },
+  {
+    "id": "yulaf-ezmesi",
+    "q": [
+      "yulaf ezmesi"
+    ],
+    "sub": [
+      "Yulaf Ezmesi"
+    ],
+    "must": [
+      "yulaf"
+    ],
+    "not": [
+      "glutensiz",
+      "organik",
+      "protein",
+      "cikolata",
+      "kakao",
+      "meyveli",
+      "granola",
+      "bebek",
+      "cocuk",
+      "aromali",
+      "\\d+ ?gr ?/"
+    ],
+    "size": [
+      300,
+      1100
+    ],
+    "note": "Sade ve ince öğütülmüş yulaf ezmesi. BİM'in iki ürünü tek kayıtta birleştiren '500 Gr/İnce Öğütülmüş 350 Gr' kaydı elenir: API 850 g diyor, fiyat tek paketin fiyatı."
+  },
+  {
+    "id": "tarhana",
+    "q": [
+      "tarhana"
+    ],
+    "sub": [
+      "Tarhana"
+    ],
+    "must": [
+      "tarhana"
+    ],
+    "not": [
+      "corbasi",
+      "organik",
+      "vegan",
+      "glutensiz"
+    ],
+    "size": [
+      250,
+      1100
+    ],
+    "note": "Kuru (toz) tarhana, tatlı ya da acı. Knorr gibi hazır 'Tarhana Çorbası' poşetleri elenir. Yöresel ürün: zincirler arasında kg fiyatı 2 kat değişebiliyor; paketler 250-500 g."
+  },
+  {
+    "id": "bugday-unu",
+    "q": [
+      "buğday unu",
+      "un"
+    ],
+    "sub": [
+      "Buğday Unu"
+    ],
+    "not": [
+      "tam bugday",
+      "kepekli",
+      "esmer",
+      "organik",
+      "siyez",
+      "glutensiz",
+      "baklavalik",
+      "boreklik",
+      "pastalik",
+      "pizza",
+      "sari un",
+      "cavdar",
+      "karakilcik",
+      "ruseym"
+    ],
+    "size": [
+      800,
+      2500
+    ],
+    "note": "Beyaz (çok amaçlı) buğday unu, 1-2 kg. Türkiye'de evler sık sık 5 kg alır ve 5 kg kg başına ~%10-30 ucuz; yönerge gereği 5 kg aralık dışında."
+  },
+  {
+    "id": "misir-unu",
+    "q": [
+      "mısır unu"
+    ],
+    "sub": [
+      "Mısır Unu"
+    ],
+    "must": [
+      "misir unu"
+    ],
+    "not": [
+      "organik",
+      "glutensiz"
+    ],
+    "size": [
+      200,
+      1100
+    ],
+    "note": "Paketler 250-500 g. Glutensiz etiketli olanlar özel (pahalı) seri olduğu için elenir."
+  },
+  {
+    "id": "nohut-unu",
+    "q": [
+      "nohut unu"
+    ],
+    "must": [
+      "nohut unu"
+    ],
+    "not": [
+      "organik"
+    ],
+    "size": [
+      250,
+      1100
+    ],
+    "note": "Tek ürün var (Reis Glutensiz Nohut Unu). Nohut unu doğası gereği glutensiz olduğu için 'glutensiz' elenmez. Yalnız Migros ve CarrefourSA."
+  },
+  {
+    "id": "galeta-unu",
+    "q": [
+      "galeta unu"
+    ],
+    "sub": [
+      "Galeta Unu"
+    ],
+    "must": [
+      "galeta"
+    ],
+    "not": [
+      "organik",
+      "panko",
+      "glutensiz",
+      "baharatli"
+    ],
+    "size": [
+      150,
+      600
+    ],
+    "note": "Sade galeta unu 250-400 g. Panko ayrı ürün."
+  },
+  {
+    "id": "haslanmis-nohut",
+    "q": [
+      "haşlanmış nohut",
+      "nohut konserve"
+    ],
+    "must": [
+      "nohut"
+    ],
+    "any": [
+      "haslanmis",
+      "konserve"
+    ],
+    "not": [
+      "organik",
+      "fasulye",
+      "humus",
+      "kavrulmus",
+      "leblebi",
+      "unu",
+      "cips",
+      "soslu"
+    ],
+    "size": [
+      210,
+      540
+    ],
+    "note": "DİKKAT: malzeme süzülmüş ağırlık (240 g), raflardaki ağırlık net (suyuyla). 400 g kavanoz ≈ 240 g süzülmüş, 800 g ≈ 480 g. Seçilen paket net ağırlıkla yazılır; gram başı maliyet yaklaşık %40 düşük görünür. Eşleştiricide süzme oranı yok. Kavanoz net ağırlığı yazar; süzülmüş ağırlık yaklaşık %60: yield 0.6, aralık süzülmüş gram.",
+    "yield": 0.6
+  },
+  {
+    "id": "haslanmis-fasulye",
+    "q": [
+      "haşlanmış fasulye",
+      "haşlanmış kuru fasulye"
+    ],
+    "must": [
+      "fasulye"
+    ],
+    "any": [
+      "haslanmis",
+      "konserve"
+    ],
+    "not": [
+      "organik",
+      "kirmizi",
+      "barbunya",
+      "nohut",
+      "pilaki",
+      "soslu",
+      "salcali",
+      "borulce",
+      "taze"
+    ],
+    "size": [
+      210,
+      540
+    ],
+    "note": "Beyaz kuru fasulye; kırmızı (barbunya/kidney) elenir. Süzülmüş/net ağırlık sorunu haşlanmış nohuttaki gibi: paket net ağırlıkla yazılır. Kavanoz net ağırlığı yazar; süzülmüş ağırlık yaklaşık %60: yield 0.6, aralık süzülmüş gram.",
+    "yield": 0.6
+  },
+  {
+    "id": "haslanmis-mercimek",
+    "q": [
+      "haşlanmış mercimek",
+      "haşlanmış yeşil mercimek"
+    ],
+    "must": [
+      "mercimek"
+    ],
+    "any": [
+      "haslanmis",
+      "konserve"
+    ],
+    "not": [
+      "organik",
+      "kirmizi",
+      "corba",
+      "kofte"
+    ],
+    "size": [
+      300,
+      900
+    ],
+    "note": "Market Fiyatı'nda haşlanmış yeşil mercimek bulunamadı (İstanbul Anadolu, geniş aramayla da). Kural, ürün gelirse diye duruyor; şimdilik hiçbir zincirde fiyat çıkmaz."
+  },
+  {
+    "id": "konserve-misir",
+    "q": [
+      "mısır konserve",
+      "konserve mısır",
+      "tatlı mısır"
+    ],
+    "sub": [
+      "Mısır Konservesi"
+    ],
+    "must": [
+      "misir"
+    ],
+    "not": [
+      "organik",
+      "patlak",
+      "cips",
+      "kocan",
+      "bebek misir",
+      "soslu",
+      "meksika",
+      "garnitur",
+      "haslanmis misir"
+    ],
+    "size": [
+      150,
+      900
+    ],
+    "note": "Taneli mısır konservesi; 3x200/3x210 gibi çoklu paketler toplam ağırlıkla okunur. Koçan ve vakumlu haşlanmış koçan elenir. Etiketlerde 200-340 g'nin net mi süzülmüş mü olduğu üründen ürüne değişiyor; paket yazılan ağırlıkla alınır."
+  },
+  {
+    "id": "tursu-salatalik",
+    "q": [
+      "salatalık turşusu"
+    ],
+    "sub": [
+      "Salatalık Turşusu"
+    ],
+    "must": [
+      "salatalik"
+    ],
+    "not": [
+      "tatli",
+      "alman",
+      "barbeku",
+      "burger",
+      "halka",
+      "dilim",
+      "hafif",
+      "az tuzlu",
+      "kornison",
+      "organik"
+    ],
+    "size": [
+      300,
+      1000
+    ],
+    "note": "Sade (ekşi) salatalık turşusu, 670-680 g kavanoz = net ağırlık (≈350-400 g süzülmüş, malzemenin 350 g süzülmüş paketine yakın). Tatlı, Alman tipi, kornişon ve 1,6 kg elenir."
+  },
+  {
+    "id": "tam-bugday-ekmek",
+    "q": [
+      "tam buğday tost ekmeği",
+      "tam buğday ekmeği",
+      "tam buğdaylı tost"
+    ],
+    "must": [
+      "tam bugday"
+    ],
+    "any": [
+      "tost",
+      "ekmeg",
+      "ekmek"
+    ],
+    "not": [
+      "organik",
+      "glutensiz",
+      "protein",
+      "cavdar",
+      "eksi",
+      "baget",
+      "koy ekmeg",
+      "otantik",
+      "rustik",
+      "lavas",
+      "unu"
+    ],
+    "size": [
+      300,
+      800
+    ],
+    "note": "Paketli dilimli tam buğday ekmeği. Adında 'tost' geçen tek ürün var (Uno Süper Tost), bu yüzden paketli tam buğday ekmeği ve tava ekmeği de kabul; ekşi mayalı, baget, köy ekmeği gibi pahalı fırın ürünleri elenir."
+  },
+  {
+    "id": "lavas",
+    "q": [
+      "lavaş"
+    ],
+    "sub": [
+      "Lavaş ve Tortilla"
+    ],
+    "must": [
+      "lavas",
+      "\\d+ ?(gr|g|kg)\\b"
+    ],
+    "not": [
+      "tortilla",
+      "tortifit",
+      "fit ekmek",
+      "tam bugday",
+      "kepekli",
+      "esmer",
+      "glutensiz",
+      "protein",
+      "yulaf",
+      "cavdar",
+      "eksi maya",
+      "tohumlu",
+      "chia",
+      "keten",
+      "misir"
+    ],
+    "gPerPiece": 65,
+    "preferWeight": true,
+    "size": [
+      3,
+      15
+    ],
+    "low": 0.2,
+    "note": "Lavaşın tanesi 30-90 g arası değişiyor, adet karşılaştırması yanıltıcı; bu yüzden hep gramdan sayılır: 1 adet = 65 g (Uno Geleneksel Lavaş 25 cm 6 Adet 390 Gr; Nimet 12'li 840 g ve Untad 8'li 560 g de 70 g). Gramı yazmayan kayıtlar elenir. BİM/A101 lavaşı markalıdan 3 kat ucuz ve gerçek; varsayılan 0.35 alt sınır onları attığı için low 0.2."
+  },
+  {
+    "id": "yufka",
+    "q": [
+      "yufka"
+    ],
+    "sub": [
+      "Yufka"
+    ],
+    "must": [
+      "yufka",
+      "\\d+ ?(gr|g|kg)\\b"
+    ],
+    "not": [
+      "baklavalik",
+      "ucgen",
+      "boreklik",
+      "sigara",
+      "kadayif",
+      "milfoy",
+      "el acma",
+      "pirinc"
+    ],
+    "gPerPiece": 170,
+    "preferWeight": true,
+    "size": [
+      2,
+      7
+    ],
+    "note": "Günlük (sade) yufka gramdan sayılır: 1 yaprak = 170 g (Unistanbul '3 Yapraklı Yufka 500 Gr'; 500 g paket = 3 yaprak). Baklavalık, üçgen, su böreklik, el açma ve gramı yazmayan kayıtlar elenir."
+  },
+  {
+    "id": "pirinc-patlagi",
+    "q": [
+      "pirinç patlağı"
+    ],
+    "must": [
+      "pirinc patlag"
+    ],
+    "not": [
+      "misir",
+      "aromali",
+      "cikolata",
+      "sutlu",
+      "kapli",
+      "barbeku",
+      "taco",
+      "peynir",
+      "aci",
+      "eksi",
+      "tohum",
+      "seeds",
+      "aycicek",
+      "tahilli",
+      "ispanak",
+      "pancar",
+      "gurme",
+      "karabugday",
+      "kinoa",
+      "pops",
+      "gong",
+      "bal",
+      "pasta susu",
+      "boncuk",
+      "draje"
+    ],
+    "gPerPiece": 7.5,
+    "size": [
+      8,
+      27
+    ],
+    "note": "Yuvarlak sade pirinç patlağı (galeta gibi). 1 adet = 7,5 g (100 g paket ≈ 13 adet, 120 g Kupiec ≈ 16). Hepsi doğası gereği glutensiz etiketli, o yüzden glutensiz elenmez. Eti Gong gibi lokmalık patlaklar ve tohumlu/aromalı olanlar elenir."
+  },
+  {
+    "id": "domates",
+    "q": [
+      "domates"
+    ],
+    "sub": [
+      "Domates"
+    ],
+    "must": [
+      "domates"
+    ],
+    "not": [
+      "kokteyl",
+      "seker domates",
+      "cherry",
+      "atistirmalik",
+      "organik",
+      "salkim",
+      "pembe",
+      "paket"
+    ],
+    "loose": true,
+    "note": "Tartılı sofralık domates; kg fiyatından 500 g hesaplanır. Kural koordinatörün test ettiği haliyle; bu oturumda API kesildiği için yeniden denenemedi."
+  },
+  {
+    "id": "salatalik",
+    "q": [
+      "salatalık"
+    ],
+    "sub": [
+      "Salatalık"
+    ],
+    "must": [
+      "salatalik"
+    ],
+    "not": [
+      "tursu",
+      "organik",
+      "kornison",
+      "mini",
+      "badem"
+    ],
+    "loose": true,
+    "note": "Tartılı salatalık. Zincirler sıradan salatalığı da 'Çengelköy Salatalık' diye listeliyor (BİM ve CarrefourSA'da tek seçenek), bu yüzden Çengelköy elenmez; badem (mini) salatalık elenir. Keşif dökümüne göre yazıldı, API kesildiği için test edilemedi."
+  },
+  {
+    "id": "kuru-sogan",
+    "q": [
+      "kuru soğan",
+      "soğan"
+    ],
+    "sub": [
+      "Soğan"
+    ],
+    "must": [
+      "sogan"
+    ],
+    "not": [
+      "taze",
+      "kirmizi",
+      "mor",
+      "arpacik",
+      "organik"
+    ],
+    "loose": true,
+    "note": "Sarı kuru soğan, dökme ya da file; kg fiyatından hesaplanır. Kırmızı/mor soğan elenir. Keşif dökümüne göre yazıldı, API kesildiği için test edilemedi."
+  },
+  {
+    "id": "taze-sogan",
+    "q": [
+      "taze soğan"
+    ],
+    "sub": [
+      "Soğan"
+    ],
+    "must": [
+      "taze sogan"
+    ],
+    "loose": true,
+    "note": "Çoğunlukla demet olarak satılıyor; '1 Demet' paket boyu okunamadığı için şimdilik yalnız kg ile satılanlar eşleşiyor. Keşif dökümüne göre yazıldı, API kesildiği için test edilemedi. Demet olarak da satılır: 1 demet ≈ 150 g (bizim paketimiz).",
+    "gPerPiece": 150
+  },
+  {
+    "id": "sarimsak",
+    "q": [
+      "sarımsak"
+    ],
+    "sub": [
+      "Sarımsak"
+    ],
+    "must": [
+      "sarimsak"
+    ],
+    "not": [
+      "toz",
+      "tursu",
+      "sos",
+      "ezme",
+      "dondurulmus",
+      "taze sarimsak",
+      "organik",
+      "soyulmus"
+    ],
+    "loose": true,
+    "note": "Kuru baş sarımsak, file ya da kg; kg fiyatından 100 g hesaplanır. Toz, turşu, soyulmuş, dondurulmuş elenir. Keşif dökümüne göre yazıldı, API kesildiği için test edilemedi."
+  },
+  {
+    "id": "patates",
+    "q": [
+      "patates"
+    ],
+    "sub": [
+      "Patates"
+    ],
+    "must": [
+      "patates"
+    ],
+    "not": [
+      "cips",
+      "dondurulmus",
+      "tatli patates",
+      "mor",
+      "organik",
+      "baby",
+      "bebek",
+      "dilim",
+      "parmak",
+      "baharatli",
+      "kizartmalik"
+    ],
+    "loose": true,
+    "note": "Tartılı ya da file patates; kg fiyatından hesaplanır. Keşif dökümüne göre yazıldı, API kesildiği için test edilemedi. Dilimli/hazır ve kızartmalık patates hariç: sade dökme patates."
+  }
+]
