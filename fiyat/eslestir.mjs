@@ -143,6 +143,19 @@ export function checkProduct(product, ingredient, rule) {
   return { ok: true, size }
 }
 
+/**
+ * Ürün rafta kiloyla mı (tartıyla) satılıyor? "Domates Kg", "Dana Kıyma 1 Kg" evet; "Kıyma 400 Gr", "Çilek Paket 500 Gr",
+ * "Maydanoz 1 Demet", "2 Kg" çuval hayır. Tartıyla satılmayan üründe fiyat bölünmez: müşteri rafta paketin fiyatını öder.
+ */
+export function soldByWeight(product) {
+  const t = fold(product.title)
+  if (/\d\s*(gr|g|gram|ml|cl|lt|l)\b/.test(t)) return false
+  if (/\b(adet|demet|bag|paket|li|lu)\b|'(li|lu|lı|lü)\b/.test(t)) return false
+  const kg = t.match(/(\d+(?:[.,]\d+)?)\s*kg\b/)
+  if (kg) return Number(kg[1].replace(',', '.')) === 1
+  return /\bkg\b/.test(t) || /^1\s*kg$/i.test(String(product.refinedVolumeOrWeight ?? '').trim())
+}
+
 export const round = (n, d = 2) => Math.round(n * 10 ** d) / 10 ** d
 
 function median(xs) {
@@ -198,8 +211,11 @@ export function pickOffers(products, ingredient, rawRule, chainMap) {
   for (const [chain, list] of Object.entries(byChain)) {
     list.sort((a, b) => a.unit - b.unit || a.d.price - b.d.price)
     const best = list[0]
-    const pack = rule.loose ? ingredient.pack : round(best.size, 3)
-    const price = rule.loose ? round(best.unit * ingredient.pack) : best.d.price
+    // Tartıyla satılan üründe fiyat bizim paketimize göre hesaplanır (raf etiketi kilo fiyatıdır);
+    // paketli üründe gerçek paket ve gerçek fiyat kalır, çünkü müşteri kasada onu öder.
+    const weighed = !!rule.loose && soldByWeight(best.p)
+    const pack = weighed ? ingredient.pack : round(best.size, 3)
+    const price = weighed ? round(best.unit * ingredient.pack) : best.d.price
     chains[chain] = {
       price,
       pack,
@@ -216,6 +232,7 @@ export function pickOffers(products, ingredient, rawRule, chainMap) {
       depotName: best.d.depotName,
       indexTime: best.d.indexTime ?? null,
       options: list.length,
+      weighed,
     }
   }
   return { chains, candidates: rows.length, median: med, rejected }

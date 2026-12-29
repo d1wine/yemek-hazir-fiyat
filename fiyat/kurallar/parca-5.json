@@ -40,19 +40,22 @@
     ],
     "not": [
       "gogus fume",
-      "kg"
+      "kg",
+      "salam",
+      "sucuk",
+      "sosis",
+      "jambon"
     ],
     "size": [
       50,
       250
     ],
-    "note": "Paketli dilimli hindi füme, 50–250 g. Kiloluk şarküteri reyonu hariç."
+    "note": "Paketli dilimli hindi füme, 50–250 g. Kiloluk şarküteri reyonu hariç. 29.12: hindi salam seçiliyordu, hariç."
   },
   {
     "id": "dana-biftek",
     "q": [
       "dana biftek",
-      "dana bonfile",
       "antrikot"
     ],
     "must": [
@@ -60,7 +63,6 @@
     ],
     "any": [
       "biftek",
-      "bonfile",
       "antrikot"
     ],
     "not": [
@@ -70,10 +72,11 @@
       "pastirma",
       "fume",
       "hamburger",
-      "burger"
+      "burger",
+      "bonfile"
     ],
     "loose": true,
-    "note": "Biftek/bonfile/antrikot, kg fiyatı. Çok az markette var."
+    "note": "Biftek/bonfile/antrikot, kg fiyatı. Çok az markette var. 29.12: en pahalı kesim bonfile seçiliyordu; bonfile hariç."
   },
   {
     "id": "dana-cigeri",
@@ -93,14 +96,17 @@
       "kopek",
       "mama",
       "pilic",
-      "tavuk",
       "yurek",
       "banvit",
       "erpilic",
-      "beypilic"
+      "beypilic",
+      "pismis",
+      "arnavut",
+      "ciğercisi",
+      "cigercisi"
     ],
     "loose": true,
-    "note": "Dana ciğeri kg. Aramada çoğu zaman çıkmıyor; yoksa tahmin."
+    "note": "Dana ciğeri kg. Aramada çoğu zaman çıkmıyor; yoksa tahmin. 29.12: pişmiş Arnavut ciğeri seçiliyordu, hariç."
   },
   {
     "id": "somon-fileto",
@@ -157,8 +163,8 @@
       "karides et",
       "ayiklanmis",
       "et karides",
-      "jumbo",
-      "temizlenmis"
+      "temizlenmis",
+      "kabuksuz"
     ],
     "not": [
       "kalamar",
@@ -174,7 +180,7 @@
       200,
       1000
     ],
-    "note": "Ayıklanmış (et) dondurulmuş karides, 200 g–1 kg. Kaplamalı, bohça, kalamar karışımı hariç."
+    "note": "Ayıklanmış (et) dondurulmuş karides, 200 g–1 kg. Kaplamalı, bohça, kalamar karışımı hariç. 29.12: adında ayıklanmış yazmayan jumbo karides alınmaz."
   },
   {
     "id": "tofu",
@@ -341,13 +347,22 @@
       "cikolata",
       "cilek",
       "muz",
-      "karamel"
+      "karamel",
+      "balkabagi",
+      "kabak cekirdegi",
+      "bezelye",
+      "pirinc",
+      "kenevir",
+      "soya",
+      "vegan",
+      "bitkisel",
+      "kolajen"
     ],
     "size": [
       300,
       1200
     ],
-    "note": "Sade/aromasız protein tozu. Market zincirlerinde çoğu aromalı; sade yoksa tahmin."
+    "note": "Sade/aromasız protein tozu. Market zincirlerinde çoğu aromalı; sade yoksa tahmin. 29.12: bitkisel (balkabağı çekirdeği) protein seçiliyordu; yalnız süt (whey) proteini."
   },
   {
     "id": "kinoa",
@@ -413,13 +428,14 @@
     ],
     "not": [
       "tatli",
-      "hazir"
+      "hazir",
+      "mini"
     ],
     "size": [
       100,
       600
     ],
-    "note": "Güllaç yaprağı; Ramazan dışında çoğu markette yok, yoksa tahmin."
+    "note": "Güllaç yaprağı; Ramazan dışında çoğu markette yok, yoksa tahmin. 29.12: mini ambalaj hariç."
   },
   {
     "id": "asurelik-bugday",
@@ -696,13 +712,16 @@
       "seker ilavesiz",
       "kremali",
       "hosbes",
-      "wafer"
+      "wafer",
+      "tadelle",
+      "findikli",
+      "sutlu"
     ],
     "size": [
       50,
       200
     ],
-    "note": "Sade bitter tablet çikolata, 50–200 g."
+    "note": "Sade bitter tablet çikolata, 50–200 g. 29.12: fındıklı Tadelle seçiliyordu, hariç."
   },
   {
     "id": "vanilin",
@@ -849,8 +868,7 @@
     "any": [
       "ic ",
       "ici",
-      "boz",
-      "toz"
+      "boz"
     ],
     "not": [
       "kabuklu",
@@ -860,13 +878,16 @@
       "kahve",
       "cikolata",
       "ezme",
-      "krem"
+      "krem",
+      "kaplamali",
+      "susam",
+      "toz"
     ],
     "size": [
       50,
       500
     ],
-    "note": "İç (kabuksuz) antep fıstığı, tatlı için; kabuklu kavrulmuş çerezlik hariç. Toz fıstık da sayılır."
+    "note": "İç (kabuksuz) antep fıstığı, tatlı için; kabuklu kavrulmuş çerezlik hariç. Toz fıstık da sayılır. 29.12: susam kaplamalı çerez ve toz fıstık seçiliyordu (toz kilo başı çok pahalı), ikisi de hariç."
   },
   {
     "id": "kuru-incir",
@@ -1027,13 +1048,15 @@
       "top",
       "organik",
       "light",
-      "cubuk"
+      "cubuk",
+      "pizza",
+      "ristorante"
     ],
     "size": [
       150,
       700
     ],
-    "note": "Rende ya da blok pizza mozzarellası, 150–700 g. Suda (taze top) mozzarella hariç: daha pahalı ve farklı kullanım."
+    "note": "Rende ya da blok pizza mozzarellası, 150–700 g. Suda (taze top) mozzarella hariç: daha pahalı ve farklı kullanım. 29.12: dondurulmuş pizza seçiliyordu, pizza hariç."
   },
   {
     "id": "pastirma",
@@ -1065,9 +1088,7 @@
       "kuzu"
     ],
     "any": [
-      "kusbasi",
-      "but",
-      "gerdan"
+      "kusbasi"
     ],
     "not": [
       "corbalik",
@@ -1077,10 +1098,13 @@
       "kafa",
       "ciger",
       "kiyma",
-      "sis"
+      "sis",
+      "gerdan",
+      "incik",
+      "kol"
     ],
     "loose": true,
-    "note": "Kuzu kuşbaşı (kemiksiz) kg. Çok az markette var."
+    "note": "Kuzu kuşbaşı (kemiksiz) kg. Çok az markette var. 29.12: kemikli kuzu gerdan seçiliyordu; yalnız kuşbaşı yazanlar."
   },
   {
     "id": "palamut",
@@ -1098,8 +1122,7 @@
       "fume"
     ],
     "loose": true,
-    "gPerPiece": 1000,
-    "note": "Taze palamut. '1 Adet' satılır; bir palamut ≈ 1 kg kabul edildi (mevsimine göre 0,7–1,5 kg)."
+    "note": "Taze palamut. '1 Adet' satılır; bir palamut ≈ 1 kg kabul edildi (mevsimine göre 0,7–1,5 kg). 29.12: \"1 Adet\" kayıtları alınmaz: tanenin ağırlığı belli değil, kilo fiyatıyla karışıyordu (127 / 350 TL). Yalnız kilo fiyatı."
   },
   {
     "id": "mercimek-makarnasi",
@@ -1108,7 +1131,7 @@
       "mercimekli makarna"
     ],
     "must": [
-      "mercimek"
+      "kirmizi mercimek"
     ],
     "any": [
       "makarna",
@@ -1117,13 +1140,16 @@
     ],
     "not": [
       "cips",
-      "corba"
+      "corba",
+      "sari",
+      "misir",
+      "organik"
     ],
     "size": [
       200,
       600
     ],
-    "note": "Kırmızı mercimek makarnası; çoğu markette yok, yoksa tahmin."
+    "note": "Kırmızı mercimek makarnası; çoğu markette yok, yoksa tahmin. 29.12: sarı mercimek-mısır makarnası ve organik seçiliyordu; yalnız kırmızı mercimek, organik hariç."
   },
   {
     "id": "kuru-borulce",

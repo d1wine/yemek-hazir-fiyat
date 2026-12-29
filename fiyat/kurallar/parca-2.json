@@ -655,14 +655,16 @@
       "bal",
       "pasta susu",
       "boncuk",
-      "draje"
+      "draje",
+      "tuzlu",
+      "kaya tuzu"
     ],
     "gPerPiece": 7.5,
     "size": [
       8,
       27
     ],
-    "note": "Yuvarlak sade pirinç patlağı (galeta gibi). 1 adet = 7,5 g (100 g paket ≈ 13 adet, 120 g Kupiec ≈ 16). Hepsi doğası gereği glutensiz etiketli, o yüzden glutensiz elenmez. Eti Gong gibi lokmalık patlaklar ve tohumlu/aromalı olanlar elenir."
+    "note": "Yuvarlak sade pirinç patlağı (galeta gibi). 1 adet = 7,5 g (100 g paket ≈ 13 adet, 120 g Kupiec ≈ 16). Hepsi doğası gereği glutensiz etiketli, o yüzden glutensiz elenmez. Eti Gong gibi lokmalık patlaklar ve tohumlu/aromalı olanlar elenir. 29.12: tuzlu patlak hariç."
   },
   {
     "id": "domates",

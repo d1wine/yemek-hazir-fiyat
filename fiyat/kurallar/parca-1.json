@@ -615,13 +615,14 @@
       "kokteyl",
       "mini",
       "isil islem",
-      "\\d\\s*x\\s*\\d"
+      "\\d\\s*x\\s*\\d",
+      "acili"
     ],
     "size": [
       150,
       500
     ],
-    "note": "Fermente dana sucuk, 150–500 g paket. Isıl işlem görmüş sucuk (Gıda Kodeksi'nde ayrı ürün, daha ucuz) adında yazıyorsa hariç; yazmıyorsa elenemez. Hindi/tavuk ve 75–100 g aç-bitir paketler hariç. Kaynak: kesif.txt."
+    "note": "Fermente dana sucuk, 150–500 g paket. Isıl işlem görmüş sucuk (Gıda Kodeksi'nde ayrı ürün, daha ucuz) adında yazıyorsa hariç; yazmıyorsa elenemez. Hindi/tavuk ve 75–100 g aç-bitir paketler hariç. Kaynak: kesif.txt. 29.12: acılı sucuk hariç."
   },
   {
     "id": "hamsi",
