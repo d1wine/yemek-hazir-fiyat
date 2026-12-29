@@ -1,0 +1,69 @@
+# Her gün güncel market fiyatlarını çeker (Market Fiyatı / TÜBİTAK BİLGEM) ve data/prices-live.json'u günceller.
+# Marketler fiyatları sabah bildirir (dosyalarda 11:30 civarı); çekim Türkiye saatiyle 12:30'da başlar.
+# Denetim ciddi bir sorun bulursa dosya değişmez ve iş kırmızı biter (GitHub sahibine e-posta gönderir).
+# Uygulama dosyayı https://raw.githubusercontent.com/d1wine/yemek-hazir-fiyat/main/data/prices-live.json adresinden okur.
+name: Güncel fiyatlar
+
+on:
+  schedule:
+    - cron: '30 9 * * *'
+  workflow_dispatch:
+    inputs:
+      deneme:
+        description: 'Yalnız kısa bağlantı denemesi (dosya değişmez)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fiyat
+  cancel-in-progress: false
+
+jobs:
+  cek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # Kod, kurallar ve malzeme listesi uygulamanın deposundan alınır (salt okunur anahtar); yeni malzeme elle taşınmaz.
+      # Alınamazsa depodaki son kopyayla devam edilir.
+      - name: Uygulama deposundan kodu ve malzemeleri al
+        env:
+          ANAHTAR: ${{ secrets.APP_DEPO_ANAHTARI }}
+        run: |
+          set -e
+          if [ -z "$ANAHTAR" ]; then echo "::warning::Anahtar yok, son kopya kullanılıyor."; exit 0; fi
+          mkdir -p ~/.ssh && printf '%s\n' "$ANAHTAR" > ~/.ssh/app && chmod 600 ~/.ssh/app
+          ssh-keyscan github.com >> ~/.ssh/known_hosts 2>/dev/null
+          if ! GIT_SSH_COMMAND="ssh -i ~/.ssh/app -o IdentitiesOnly=yes" git clone -q --depth 1 git@github.com:d1wine/yemekk-hazir.git /tmp/app; then
+            echo "::warning::Uygulama deposu okunamadı, son kopya kullanılıyor."; rm -f ~/.ssh/app; exit 0
+          fi
+          rm -f ~/.ssh/app
+          test -s /tmp/app/data/ingredients.json && test -f /tmp/app/fiyat/cek.mjs
+          cp /tmp/app/fiyat/*.mjs /tmp/app/fiyat/NASIL.md fiyat/
+          rm -f fiyat/kurallar/*.json && cp /tmp/app/fiyat/kurallar/*.json fiyat/kurallar/
+          cp /tmp/app/data/ingredients.json data/
+          node -e "import('./fiyat/dosya.mjs').then(m => { const r = m.loadRules(), i = m.loadIngredients(); const list = Array.isArray(i) ? i : i.ingredients; console.log(list.length + ' malzeme, ' + Object.keys(r).length + ' kural') })"
+      - name: Kısa deneme
+        if: ${{ inputs.deneme }}
+        run: node fiyat/cek.mjs --sehir istanbul-anadolu --malzeme yumurta,sut,domates
+      - name: Fiyatları çek ve denetle
+        if: ${{ !inputs.deneme }}
+        run: node fiyat/cek.mjs
+      - name: Değiştiyse kaydet
+        if: ${{ !inputs.deneme }}
+        run: |
+          git add -A fiyat data
+          if git diff --cached --quiet; then
+            echo "Değişiklik yok."
+            exit 0
+          fi
+          git config user.name "fiyat-botu"
+          git config user.email "fiyat-botu@users.noreply.github.com"
+          git commit -m "Güncel fiyatlar $(date -u +%Y-%m-%d)"
+          git push
